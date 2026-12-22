@@ -48,6 +48,7 @@ results in `results/` is:
 | Non-compensation | `steam_noncomp_100k_v01.py`, `steam_noncomp_boot_v01.py` | `results/analysis/noncomp_100k_v01/` |
 | Marginal effects | `steam_ame_v01.py` | `results/analysis/ame_100k_v01/` |
 | Robustness | `steam_robustness_master_v01.py`, `steam_robustness_table_v01.py` | `results/analysis/robustness_v01/` |
+| Leave-one-game-out | `steam_loo_game_v01.py` | `results/analysis/loo_game_v01/` |
 
 Two stages are expensive and were run with explicit parallelism:
 
@@ -71,7 +72,8 @@ same for the interaction model, resampling games as whole blocks.
 | Failure effect (unweighted, pooled) | `mb_fail` −2.294, 95% interval [−2.646, −1.759] | `results/analysis/noncomp_100k_v01/` |
 | Asymmetry | interaction with praise 0.231 [−0.13, 0.59]; with criticism 1.357 [1.17, 1.49] | same |
 | Marginal effect of a failure | −14.84 percentage points pooled; −4.03 English, −26.48 Chinese | `results/analysis/ame_100k_v01/` |
-| Typology | must-be A01, A12; must-be on the penalty side A06, A14; attractive A02–A04; performance A05, A09; one reversal A08; unidentifiable A07, A10, A11; insufficient support A13 | `results/analysis/robustness_v01/typology_final*.csv` |
+| Typology | must-be A01, A12; must-be on the penalty side A06, A11, A14; attractive A02–A04; performance A05, A09; one reversal A08; unidentifiable A07, A10; insufficient support A13 | `results/analysis/robustness_v01/typology_final*.csv` |
+| Leave-one-game-out | `mb_fail` stays between −2.371 and −2.174 across all 21 fits (−2.293 in the full sample) and is negative in every one; the criticism interaction stays between 1.291 and 1.392, the praise interaction between 0.168 and 0.372 | `results/analysis/loo_game_v01/` |
 
 ## Layout
 

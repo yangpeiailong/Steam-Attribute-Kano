@@ -1,0 +1,21 @@
+{
+  "spec": "S4 game FE + must-be {A06,A12,A14}",
+  "full_sample": {
+    "mb_fail": -2.293916899937699,
+    "mb_fail_x_pos_other": 0.2311894081631337,
+    "mb_fail_x_neg_other": 1.356920119541069,
+    "pos_other": 1.5728669867089005,
+    "neg_other": -1.6270105095534544
+  },
+  "n_games": 21,
+  "mb_fail_min": -2.3714233592986917,
+  "mb_fail_max": -2.174335435366194,
+  "mb_fail_median": -2.2924548011581383,
+  "x_pos_min": 0.16812702881242117,
+  "x_pos_max": 0.37213981147410086,
+  "x_neg_min": 1.2912836791773261,
+  "x_neg_max": 1.3915477230428575,
+  "n_mb_fail_negative": 21,
+  "n_x_pos_above_zero": 21,
+  "n_x_neg_below_one": 0
+}
