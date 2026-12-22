@@ -93,7 +93,7 @@ upstream/
   steam1_taxonomy/            the contextual topic model that produced the attributes
     scripts/                  prepare_topic_dataset.py, run_bertopic.py, map_topics.py
     frozen_outputs/           topic_info_v3.csv, topic_mapping_v3.csv, bertopic_topics_v3.csv, topic_representative_docs_v3.csv
-docs/                         data dictionary, provenance notes, and the dated working log
+docs/                         data dictionary, topic-to-attribute notes, provenance notes, and the dated working log
 ```
 
 ## The upstream topic model, and why it is here

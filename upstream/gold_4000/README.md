@@ -1,8 +1,8 @@
 # Gold annotation and labeller benchmark (upstream)
 
-This directory holds the archived annotation experiment behind the labeller choice in Section 4.4.
-It is copied unchanged from the companion panel project (`Steam_Attribute_Gold_4000_v01`), so the
-numbers quoted in the manuscript can be recomputed without access to that project.
+This directory holds the annotation experiment behind the labeller choice in Section 4.4, archived
+here so the numbers quoted in the manuscript can be recomputed from the files that produced them
+without re-running any model.
 
 ## What the experiment is
 
@@ -26,8 +26,8 @@ numbers quoted in the manuscript can be recomputed without access to that projec
 | `holdout42_comparison/` | paired BERT vs DeepSeek comparison on the same 790 reviews, overall and per label |
 | `steam_restore_attribute_splits.py` | script that rebuilds the splits from the gold file |
 
-Model checkpoints are not included (0.4-0.7 GB each). The scripts that train the encoders live in
-the companion project; the summaries here are the frozen outputs those scripts produced.
+Model checkpoints are not included (0.4-0.7 GB each). The summaries here are the frozen outputs the
+training runs produced; the encoder training code is not part of this package.
 
 ## Headline numbers
 
@@ -41,8 +41,8 @@ Same 790 holdout reviews, micro-F1 / macro-F1 over the 38 labels with gold posit
 | DeBERTa-v3 retrained (6 epochs) | 0.419 | 0.206 | -- |
 | DeepSeek, frozen 42-label prompt, zero-shot | 0.753 | 0.558 | 0.43 |
 
-The manuscript does not repeat this table; Section 4.4 refers to the companion study for the family
-choice and reports here only the comparison of three prompt versions (base / fs1 / fs2), which is
-the measurement decision this paper actually makes. That prompt comparison lives in
+This table is the input to Section 4.4, which reports it as Table 4 alongside the comparison of
+three prompt versions (base / fs1 / fs2) in Table 5, the wording decision that fixes what the
+100,000-review labelling uses. The prompt comparison lives in
 `results/analysis/label_validate_v01/prompt_comparison.csv`, with the label-version kappa runs in
 `results/analysis/label_validate_v01/labels_validate_fs_v01/` and `.../labels_validate_fs2_v01/`.
