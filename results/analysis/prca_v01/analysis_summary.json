@@ -1,0 +1,15 @@
+{
+  "rows": 29999,
+  "games": 10,
+  "quarters": 4,
+  "recommend_rate": 0.9546651555051835,
+  "no_label_reviews": 21150,
+  "pseudo_r2": 0.6744632211508435,
+  "llf": -1802.2040010109831,
+  "aic": 3714.4080020219662,
+  "features": 55,
+  "bootstrap_replicates": 199,
+  "median_penalty": 1.2122663896136014,
+  "median_reward": 1.645621176608358,
+  "seed": 20261217
+}

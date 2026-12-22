@@ -1,0 +1,15 @@
+﻿attribute,gameFE,noFE,basis,reward_identified,n_pos,n_pos_nonrecommend,penalty_noFE,reward_noFE,crossspec
+A01,must_be,must_be,identified,True,7799,233,1.8908515851762284,1.7382457623350809,一致
+A02,attractive,attractive,identified,True,6576,180,0.8937792764960548,1.7298534061964568,一致
+A03,attractive,attractive,identified,True,6504,156,1.1563133251375213,1.998804995690356,一致
+A04,attractive,attractive,identified,True,3032,36,1.4342051643034532,2.3105797051347534,一致
+A05,performance,performance,identified,True,4988,299,0.6494208943152397,0.6497781656632775,一致
+A06,must_be(penalty_only),must_be(penalty_only),penalty_only,False,468,28,3.139744557719593,0.8587576520965844,一致
+A07,indeterminate,indeterminate,none,False,341,3,0.8114348416342022,5.647517180557523,一致
+A08,performance,must_be,identified,True,1516,50,2.869034812601161,1.4132129671631355,翻转
+A09,performance,performance,identified,True,1984,62,2.1289866421166947,1.9581767815707631,一致
+A10,indeterminate,indeterminate,none,False,624,23,1.9821279760271264,1.48992378007959,一致
+A11,must_be(penalty_only),indeterminate,penalty_only,False,344,9,1.642791200503867,1.593671589869706,一侧不可判
+A12,must_be,must_be,identified,True,1699,73,2.817850608497461,1.7582067149688667,一致
+A13,insufficient_support,insufficient_support,none,False,15,0,4.75937855359412,,一致
+A14,must_be(penalty_only),must_be(penalty_only),penalty_only,False,236,9,3.135163279804391,0.7546823065300707,一致

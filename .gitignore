@@ -1,0 +1,21 @@
+# review text and collection outputs are not redistributed
+data/raw_full_*/
+data/sample_label_100k_v01/
+data/sample_srs_v01/sample_unstratified.csv
+data/sample_unstratified_v01/sample_unstratified.csv
+*.sqlite-wal
+*.sqlite-shm
+
+# manuscript working files
+manuscript/
+*.docx
+*.doc
+*.pdf
+
+# local
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+.venv/
+*.log.bak

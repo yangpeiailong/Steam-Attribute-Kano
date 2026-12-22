@@ -1,0 +1,24 @@
+{
+  "rule": {
+    "min_pos": 100,
+    "min_counterexamples": 30,
+    "lean_cut": 0.8,
+    "identified": "share_pen_gt_rew 或 share_rew_gt_pen >= 0.80",
+    "reward_unidentified_must_be": "share_pen_gt_rew >= 0.80 -> must_be(penalty_only)",
+    "reward_unidentified_other": "attractive / performance 一律不判，标 indeterminate",
+    "reward_reported_only_if": "n_pos >= 100 且 n_pos_nonrecommend >= 30"
+  },
+  "counts": {
+    "一致": 12,
+    "翻转": 1,
+    "一侧不可判": 1
+  },
+  "indeterminate": [
+    "A07",
+    "A10",
+    "A11"
+  ],
+  "insufficient_support": [
+    "A13"
+  ]
+}

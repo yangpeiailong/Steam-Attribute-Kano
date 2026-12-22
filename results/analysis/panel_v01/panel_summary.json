@@ -1,0 +1,25 @@
+{
+  "maturity_days": 90,
+  "min_cell_matured": 30,
+  "window": [
+    "2023Q3",
+    "2026Q4"
+  ],
+  "totals": {
+    "total": 6044790,
+    "matured": 3717597,
+    "launch": 2319335,
+    "cells": 566,
+    "usable": 550
+  },
+  "panel": {
+    "games": 21,
+    "game_language_rows": 42,
+    "matured": 3717597,
+    "usable_cells": 550,
+    "cells": 564
+  },
+  "case_only": [
+    "PhantomBladeZero"
+  ]
+}

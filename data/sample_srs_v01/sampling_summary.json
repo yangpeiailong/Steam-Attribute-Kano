@@ -1,0 +1,14 @@
+{
+  "raw_root": "D:\\BaiduSyncdisk\\成都理工大学重要文件夹\\2026年论文\\Steam_Research\\Paper_Steam_Panel_fsQCA\\data\\raw_window_2025Q4_2026Q3",
+  "corpus_total": 277736,
+  "cells": 40,
+  "mode": "proportional",
+  "per_cell_target": null,
+  "target_total": 30000,
+  "fraction": null,
+  "sampled": 29999,
+  "sampled_not_recommended": 1360,
+  "sampled_not_recommended_rate": 0.045335,
+  "corpus_not_recommended_rate": 0.045404,
+  "seed": 20261217
+}

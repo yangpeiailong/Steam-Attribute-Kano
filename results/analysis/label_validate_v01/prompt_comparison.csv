@@ -1,0 +1,7 @@
+﻿version,language,reviews,human_any,model_any,mean_kappa,labels_scored,recall,precision
+base,english,149,0.423,0.302,0.703,15,0.716,0.838
+base,schinese,149,0.242,0.154,0.699,10,0.562,0.788
+fs1,english,149,0.423,0.43,0.684,16,0.759,0.715
+fs1,schinese,149,0.242,0.43,0.682,11,0.658,0.5
+fs2,english,149,0.423,0.336,0.709,16,0.724,0.857
+fs2,schinese,149,0.242,0.188,0.726,10,0.603,0.815

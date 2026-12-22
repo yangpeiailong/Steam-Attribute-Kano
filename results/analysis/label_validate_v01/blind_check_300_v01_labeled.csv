@@ -1,0 +1,522 @@
+﻿序号,language,game,period,text_length,review_text,A01,A02,A03,A04,A05,A06,A07,A08,A09,A10,A11,A12,A13,A14
+1,english,BaldursGate3,2024Q2,2247,"Baldur's Gate 3: Where Rolling the Dice Could Mean Kissing a Tentacle Monster
+
+Welcome to Baldur's Gate 3, the game that combines high-stakes adventure with the strategic depth of Dungeons & Dragons—and just a touch of eldritch horror. If you've ever wanted to role-play as a hero with questionable life choices, then this is the game for you.
+
+From the moment you wake up on an alien ship with a brain slug wiggling in your skull, you know you're in for a wild ride. This game doesn't just throw you into the deep end; it catapults you into a pit filled with goblins, wizards, and moral quandaries. Want to be a hero? Great. Want to throw your allies off a cliff because they looked at you funny? That’s cool too. The freedom is exhilarating—and a little terrifying.
+
+The character creation screen is a joy. You can spend hours crafting the perfect warrior, sorcerer, or bard, only to see them constantly tripping over their own feet. There's nothing quite like pouring your heart into creating a noble elf, only to watch them fail a simple charisma check and get insulted by a drunk dwarf.
+
+Combat is where BG3 truly shines. It's turn-based, strategic, and often hilariously unpredictable. Think you're safe behind that rock? Surprise! It's actually a mimic. Or maybe you’ll critically fail your roll and accidentally set yourself on fire. Every battle feels like a beautifully chaotic mess orchestrated by a dungeon master who’s had one too many cups of coffee.
+
+The story is rich and branching, with choices that matter. Do you side with the goblins, the tieflings, or just set the whole camp on fire and see what happens? Every decision impacts your journey and your relationships with the eclectic cast of companions, who range from brooding anti-heroes to borderline psychopaths. The dialogue options often leave you laughing out loud or groaning at the sheer absurdity.
+Did you lick that spider...?
+
+BG3 is a rollercoaster of epic fantasy, dark humor, and unexpected moments. It's perfect for anyone who loves the thrill of adventure with a side of chaos. So roll your dice, pray to the RNG gods, and prepare for a journey that's as unpredictable as it is unforgettable. Five stars for making me question my sanity and my in-game morality.",POS,,POS,,,,,,,,,,,
+2,english,Helldivers2,2024Q4,2050,"Another game that thinks that horrbile controls equals difficulty. Having to remember a dozen 8-key-stroke combinations makes this game feel more like work than a game.
+
+Edit: After fixing the above issue with macros (I don't care if this may get me banned, I'm not playing this game without these), the game is less annoying to play. There's still a ton of issues though:
+
+- Most of the game is spent walking around meaninglessly between locations. Add some enemies or shorten distances.
+- Swarms only spawn in one location at a time near one player at random. this means that 3 of 4 players don't have any enemies to fight and the gameplay is trivial for them, while one is just running from the horde since fighting it is suboptimal usually (some mission types spawn enemies around the objective, which partially fixes this, but most don't).
+- The game does not balance itself with regards to the number of players (e.g. less enemies spawn with fewer players) - in fact, it does the opposite, as each player in a team adds a buff for every player. Combined with the previously mentioned swarm spawn mechanic this makes solo almost impossible on high difficulties while 4-players is trivially easy even on the hardest difficulty.
+- Crashes and bugs galore. You can expect a big chunk of missions to fail due to random client crashes, as well as bugs like terminals not being reachable or not doing anything, or objectives not completing despite having done everything, or the server connection being lost for even 5 seconds which immediately ends the mission with zero rewards.
+- The game does not capture the mouse cursor properly, even in fullscreen mode, leading to the game losing focus a lot if using more than one monitor. This usually results in an unavoidable death as you cannot control your character for a few seconds when this happens.
+
+Also, why the hell does the game keep repeating ""press 1 2 3 to switch weapons""? I think after dozens of missions I might have just learned that. Disabling hints in the options also doesn't fix this.",NEG,NEG,,NEG,,NEG,NEG,NEG,,,,,,
+3,english,Zomboid,2026Q1,1826,"tldr It's hard in the same way that memorizing 100 digits of pi is hard and it's about as rewarding. 
+
+pz has a lot of ""potential"". I really wanted this game to be good, like 1200 hours of trying to make it fun. 
+
+pros: 
+There is no end of minutiae to waste your time. 
+I like the graphics and music. 
+
+cons: 
+Feels pointless. 
+
+When they say the game has a steep learning curve, what they mean is, you will spend hours reading how to accomplish simple tasks like make a sandwich. 
+It reminds me of learning Microsoft Access and were the process for accomplishing x is needlessly convoluted and much of the community is...less than helpful. 
+
+Main character is pretty incompetent which I suspect says more about the devs than it does anything else. Can't start a generator,  patch cloths, use a hammer or knife. I'm surprised you can change a head light without some kind of manual or experience. 
+
+You are discouraged from engaging in combat because you never quite know how your inputs will be interpreted. For example: stomp and push the same input. If you try to push when you need to stomp 50/50 odds you die. Missing an attack just happens from time to time and when it does, 50/50 odds you die. So the ""meta"" way to play is fight as little as possible, never take risks, sit in a barricaded house and grow your own food, never explore. In fact, the less you actually DO in pz the ""better"" you are playing. The ultimate pro move is to never install it in the first place. 
+
+weird they don't have a save function build into the game. 
+Do yourself a favor. C:/users/[yourusername]/Zomboid/Saves/[gamemode]/[your save folder]
+Make a copy of this to roll back your save when rng kills you. 
+
+The real problem is, once you learn to wipe your ass, so to speak, that's it. That's all there is to the game.",NEG,NEG,,NEG,POS,,NEG,,,,,,,NEG
+4,english,HogwartsLegacy,2023Q3,1769,"⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣀⡀⠠⠤⠀⠐⠒⠂⢀⢈⣉⡉⠉⣉⠉⠉⣉⡉⠉⠀⠐⠒⠂⠀⠤⠄⢀⣀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⣀⠤⠐⠂⠈⣡⡤⠤⣤⡀⢠⣾⠛⠉⠙⠀⢹⡇⢠⣿⡄⢀⣽⠃⣸⠟⢿⡀⠀⢹⣿⠛⣶⡄⢈⣁⣐⠂⠤⣀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⡀⠄⢂⣡⠄⠐⣿⠀⢸⣿⠀⠀⢹⣷⠘⣿⡀⠈⣻⠇⠀⣿⡟⠀⢻⣾⠃⣰⡿⠷⠿⣧⠀⢸⡿⢾⡟⠁⠉⢹⣿⠛⠇⣤⠬⣔⡠⢀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠌⠀⠀⠈⢻⣦⡶⠻⣧⠘⢿⣦⣀⣼⠟⠀⠙⠻⠶⠛⠀⠀⠉⠀⠀⠀⠃⠘⠛⠃⠀⠀⠛⠃⠾⡇⠈⢿⡄⠀⣸⡇⠀⡀⢿⣦⡘⠃⠀⠡⠀⠀⠀⠀
+⠀⠀⠀⠀⡨⠂⠀⠀⠀⢿⣆⠀⠿⠓⠀⠉⢉⣁⠀⠤⠄⠀⠒⠒⠀⠀⠈⠉⠉⠉⠉⠁⠀⠀⠒⠒⠀⠠⠤⠀⣀⡀⠻⠈⠉⠃⠚⢷⣤⣿⠇⠀⠐⢅⠀⠀⠀⠀
+⠀⠀⠔⠁⠀⠀⠑⢄⠀⢉⡀⠤⠐⠂⠈⠁⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⠁⠐⠂⠤⢀⡀⠀⡠⠊⠀⠀⠀⠢⠀⠀
+⢀⠊⣀⣀⣀⠀⠀⠀⠙⠒⠒⢒⠇⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠸⡒⠒⠐⠋⠀⠀⠀⣀⣀⣀⠑⡀
+⠉⠀⠀⠀⢰⠀⠀⠀⣀⠄⠂⠁⠀⠀⡠⠊⠑⠒⠢⢤⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⡤⠔⠒⠂⠑⢄⠀⠀⠈⠐⠠⣀⠀⠀⠀⡆⠀⠀⠀⠉
+⠀⠀⠀⠀⠀⢀⠄⠊⠀⠀⠀⠀⣠⠎⠀⠀⠀⠀⠀⠀⠈⠑⠦⣀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣀⠴⠊⠁⠀⠀⠀⠀⠀⠀⠱⣄⠀⠀⠀⠀⠑⠠⡀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠐⠁⠀⠀⠀⠀⢀⠞⠁⠀⠀⢀⣶⣶⣦⠀⠀⠀⠀⠈⠑⠂⠀⠠⡀⢀⠄⠀⠐⠊⠁⣠⣴⣶⣶⣄⠀⠀⠀⠀⠀⠈⠣⡀⠀⠀⠀⠀⠈⠂⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠐⠧⢄⡀⠀⠀⠘⣿⡇⣸⠀⣠⣶⣿⣿⣦⡀⠀⠀⠙⠃⠀⢀⣴⣿⣿⠛⠉⠉⣿⣿⡆⠀⠀⠀⠀⢀⡠⠼⠂⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⠲⣄⠀⠙⢷⡿⠀⣿⣿⣿⣿⣿⣿⠂⠀⠀⠀⢀⠞⠛⠉⠁⠀⢀⣴⣿⡿⠁⠀⠀⣠⠖⠁⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⢆⠀⣸⠇⠠⣿⣿⣿⣿⡏⠁⣠⣤⣤⠀⡎⠀⢀⣤⣶⣾⣿⠿⠋⠀⠀⠀⡰⠁⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢸⠀⣿⠀⢰⣿⣿⣿⣿⣿⠿⠟⠀⠀⠈⠀⢠⣿⡿⠋⠉⠀⠀⠀⠀⠀⠀⡇⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢸⠀⠘⣷⣿⣿⣿⣿⡿⠛⠳⠦⢤⣀⣀⡀⠿⠟⠓⢄⠀⠀⣠⣶⣿⣿⣷⡇⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣸⠀⠀⢹⣿⣿⣯⠘⡄⠲⣶⣶⠖⠀⠠⣶⣦⡶⠂⢠⣿⣿⣿⣿⣿⣿⠟⣇⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⠇⠀⣶⠿⠛⣿⡇⠀⢃⠀⢸⣿⡀⠀⠀⢸⣿⡇⠀⡜⠙⢿⣿⣿⣿⣿⠀⠸⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⡾⠤⠤⠿⠷⠤⠼⠷⠤⢼⠀⢸⣿⠟⠛⠛⢻⣿⠁⠀⡧⠤⠤⠤⠿⠯⠤⠤⠤⢷⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⠞⠀⠀⣠⣤⣤⣀⣀⠀⠀⡘⠀⠈⣿⠀⠀⠀⢸⣿⠀⠀⢳⠶⣾⣿⣷⡄⠀⢠⣾⣿⣧⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡠⢊⠀⠀⢿⣿⣿⣿⣿⣿⠟⠡⡁⠀⠒⠛⠒⠀⠀⠾⠛⠒⠀⢈⣄⣽⣿⣿⣧⣀⣸⣿⣿⣿⣷⢄⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⢀⡴⠋⠀⠸⣷⡀⢸⣿⣿⣿⣧⣀⠀⠀⠑⠄⠤⠄⠐⠒⠒⠂⢠⣤⣠⣾⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⠀⠙⠦⡀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⣔⠁⠀⠀⠀⠀⢻⣿⣿⣿⣿⣿⣿⣿⣿⣶⣤⡀⠀⠀⠀⠀⠀⠀⣼⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⡇⠀⠀⠈⣢⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠈⠢⡀⠀⠀⠀⠀⠉⣹⣿⣿⣿⣿⣿⣿⣿⣿⣿⣦⠀⠀⠀⠀⠀⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⡇⠀⢀⠔⠁⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠙⢄⠀⠀⢀⣾⡿⠋⠀⠀⢹⣿⣿⣿⣿⣿⣿⠀⠀⠀⠀⠀⢹⣿⣿⣿⣿⣿⣿⣿⣿⠇⠈⠉⠻⢿⣿⡇⡠⠋⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠳⡄⠈⠁⢀⡀⠿⠷⠿⠿⠛⣿⣿⠿⣿⡄⠀⠀⠀⠀⢸⣿⣿⣿⠹⣿⠟⠛⣇⠀⢀⡀⠀⠀⢩⠟⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⢦⡴⠋⠙⠦⡀⠀⣴⡾⠿⠟⠀⠀⠀⠀⠀⠀⠀⠀⣿⣿⠁⠀⣿⣀⠀⣿⠿⠋⠙⢦⡔⠁⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⠑⠢⠤⣀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠛⠀⠀⣀⠿⠟⠋⠁⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠉⠢⣄⠀⠀⠀⠀⠀⠀⣠⠔⠉⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⢣⡀⠀⠀⢀⡜⠁⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠱⠤⠤⠎⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀",,,,,,,,,,,,,,
+5,english,HogwartsLegacy,2024Q2,1155,"You know, as a person that was never a fan of harry potter, Lord of the Rings. or anything like that... I read it would take place a few centuries from harry potters time with a different story line and that got me interested.. So I took the plunge and bought myself and my 15 year old (on switch) a copy for Christmas and we were going to give it a go. Now over 100 hours later:
+You guys, I never imagined I would get so hooked to this game not to mention get attach and cry so hard. I just finished the story lines and credits and am now just wrapping it all up to get as much completion as possible. And its still a great time even if its about to be over, it hasn't gotten old to me at all. Also, the room of requirement?! That for me was the best part because it was surprise after surprise as it grew and became your center of operations and graced with just enough of your own unique flair from what you had acquired to decorate, not to mention a place to keep and care for your beautiful beasts. Id spend hours just in that room alone. 
+Next Quest-- Play it all the way through for every class.  Imma do it!
+
+Get this game people.  its good stuff.",POS,POS,POS,,,,,,,,,,,
+6,english,RDR2,2026Q3,1004,"Buy it. Go in blind. Whether you're here for the horses, the crime, the story, or just the atmosphere, I promise you won't be disappointed. This is one of my all-time favorite games.
+
+I loved every second of playing as Arthur Morgan. RDR2 just makes you feel like you're truly there. It made me laugh, cry, and it genuinely changed the way I look at some things. One of my favorite quotes from the game is, ""Take a gamble that love exists, and do a loving act."" That's a quote that's stayed with me ever since I first played.
+
+The world is beautiful, the characters feel real, and the story is something that's unlike anything I've ever played. Getting to meet some of the cast in Tombstone, AZ was an experience I'll never forget. It only reminded me how special this game is and how much it means to so many people. Mr. Mick Mellamphy is the goat.
+
+I honestly wish I could play Red Dead Redemption 2 again for the first time. If you're thinking about buying it, just do it. I can't recommend it enough.",,POS,POS,,POS,,,,,,,,,
+7,english,HogwartsLegacy,2024Q1,711,"What a gorgeous game!  I could live in this world.  I got this game for my partner who is fairly new to gaming and who loves Harry Potter.  I had heard a lot of good thing about it and wanted a familiar world in which she could immerse herself.  Hogwart's Legacy has not disappointed.  It is absolutely astonishing at capturing the look and feel of the Harry Potter universe and the play-style is easy to learn.  Often times we find ourselves just exploring the grounds and staring at the scenery, something you want to do while watching the movies.
+
+I highly recommend this game to anyone who loves Harry Potter, but also to anyone that just wants to see a fantastic world and take a stroll in the countryside.",,POS,,,POS,,POS,,,,,,,
+8,english,BaldursGate3,2024Q1,552,"Revised Review:
+
+I've warmed up to the game over time, but I've found I have more fun in subsequent playthroughs than I did in my first one. I also rarely play Act III of the game because its a lot more overwhelming and scattered than the first two Acts.
+
+Original Review:
+
+Great story, characters, writing, and so many choices. But so boring to play. Combat is slow, moving is slow, navigating menus is slow. You have to micro-manage each party member. That's not a problem if playing with other people, but then you miss out on character development.",NEG,NEG,POS,,,,NEG,,,,,,,
+9,english,Helldivers2,2024Q2,516,"Look the game is pretty solid, game play can be fun. The missions can get really challenging. That be said.. The game play loop can get really boring really quickly. There's handful of mission types, and only two enemies ( im aware more will be added). Yet the biggest thing of it all is Sony being an abusive partner, yeah not having to link PSN is cool and all but will now 180 countries/Territories being banned from it is just stupid. Honestly, i feel its only a matter of time till PSN fully forces the linking.",POS;NEG,NEG,,NEU,,,,,,,,,NEG,
+10,english,NoMansSky,2026Q4,495,"Reached 100 hours of NMS. More or less finished the initial questline to discover what the plot was about and quite enjoyed it. The post-game, never ending exploration-style is a bit too free form, but you determine what brings you back to NMS. 
+
+The music is top tier, a real rocking vibe when you're blasting around with your starship from planet to planet. I have a much older PC and it runs NMS beautifully, so check it out if you want a nice space mystery with resource management galore.",POS,POS;NEG,POS,,POS,,,,,POS,,,,
+11,english,Helldivers2,2026Q4,467,"Fun game. Solid core mechanics. Terrible developer studio.
+Premium content bloat costing hundreds of dollars and hours in order to fully engage with as well as longstanding bugs and balance issues that the studio is either unwilling or unable to address. Studio is also antagonistic towards its playerbase and uncommunicative.
+
+Thinking of getting Helldivers 2? Don't. Not unless Arrowhead changes things drastically in favor of Quality of Life and ease of access.",POS,,,NEG,,NEG,,,NEG,,,,,
+12,english,Zomboid,2026Q4,427,"It's addicting. It's like gambling. It's like scratching a lottery ticket: even the unavoidable losses and misses just make you want to scratch that itch even more.
+Some mechanics are frustrating and clunky and more than once I lost a character in a situation I feel I shouldn't have but had to because of a clunky/unintuitive mechanic. And still I returned for 90+ hours so far.
+
+If you hate yourself, you'll love the game!",NEG,,,,,,,,,,,,,
+13,english,Factorio,2024Q3,425,"This game should come with this warning:  ACTUAL TIME MACHINE.  DO NOT BEGIN UNLESS YOU HAVE NO PLANS FOR THE NEXT SEVERAL WEEKS / MONTHS.  
+
+--Now it won't let me post this review for some reason?  The game description is a factory game where you ... like . . .build stuff and then you need to build more stuff if you want to make it easier to build stuff and then eventually you build enough stuff and a rocket takes off.",NEU,,,,,,,,,,,,,
+14,english,Cyberpunk2077,2024Q1,417,"Cyberpunk 2077 is my favorite game. I can't recommend it highly enough. The game's story is top notch and personally one of the best stories I have heard. The Phantom Liberty DLC is a must, it adds new weapons, a great map expansion, new characters and quests, and an amazing story. After all of the updates their are a lot less bugs and none that are game breaking.
+
+TLDR: An amazing game I can't recommend enough.",,POS,POS,,,POS,,,,,,,,
+15,english,RimWorld,2025Q1,413,"Short version: Fun times War crimes
+Long(er) version: Rimworld, being a colony simulator with access to workshop, has next to infinite amounts of customisation. Want a small vault full of superhumans? Granted! Remote village of cultists, worshipping one of countless gods? As you wish!
+A bunch of wanderers with no constant place of living? You can have it!
+If it isnt in the game, it probably is in the workshop.",POS,,,,,,,,,,,POS,,
+16,english,HogwartsLegacy,2023Q3,393,"i don't recommend games that the developers change the terms afterwards or include terms so they can mine your computer for data they can sell to third parties.
+
+Also 
+
+""The Warner Bros. Discovery Privacy Center is Not Available in Your Region To learn more about your privacy rights, visit our Privacy Policy. "" link sends you to 404 error page, so way to find out what changes they have made",,,,,,,,,,,,,NEG,
+17,english,Terraria,2023Q3,318,Words can't describe how much love I have for this game.  The retro feel in the modern environment is just.... I can't find words to describe how awesome this game is.  Menu is a bit small but once you find the UI scale option it'll be back to normal for you.  I have this on pretty much every platform you can imagine,,,,,POS,,POS;NEG,,,,NEU,,,
+18,english,Palworld,2026Q3,313,"Really a good survival game. Everything is fun, doesn't take itself too seriously, there's plenty to do, lots of Pals with different skills, different builds and dynamics to try, base automation, excellent progression and tech tree, and a ton of quality of life features.
+
+A game made by people who like gaming.",POS,POS,,POS,,,POS,,,,,,,
+19,english,BaldursGate3,2025Q4,297,"A once in a generation game which nails everything, from start to finish. Art direction, voice acting, mechanics, it's all perfect. The sheer freedom is unlike anything I've ever experienced in a game, the ability to approach any situation or quest however you want, your imagination is the limit.",POS,,,,POS,,,,,,,,,
+20,english,EldenRing,2025Q4,289,"Get to a boss
+realize how under leveled and weak you are
+Brute force it anyway
+takes 20+ attempts
+realize youve taken an hour and you havent gotten to the second boss phase
+finally kill the boss
+reflect on how unemployed you are for sitting there that long
+10/10 would do it again
+",,,,NEU,,,,,,,,,,
+21,english,NoMansSky,2026Q2,280,I dont like it becouse the graphics gliched and when I started a new game the graphics were as bad as in a game from 80s (no hate I love those games but for this game it should be better) I tried everything but nothing worked perhaps my pc is too weak or something I ask for help.,,,,,NEG,NEG,,,,,,,,
+22,english,StardewValley,2025Q1,269,"as a fan of Harvest Moon: Back to Nature, I found this game is relatable but 1.000x times better. Definitely need to check this one if you really into farming games with broad play. Worth the price since you will play this for hundred of hours and still feel not enough",,POS,,,,,,,POS,,,,,
+23,english,HogwartsLegacy,2025Q1,232,"oKAY so im only a few hours into the game, but it is SO much fun already, open world is the perfect word for this game, there is so much to explore and see and find, and the fighting in this game feels amazing. I cannot put it down.",POS,POS,,,,,,,,,,,,
+24,english,CitiesSkylines,2024Q1,224,"I need a version of this where I only create roadways please!  I don't care about the city management part, I just want to create intricate roadways.  Is there a way to do this with this game without worrying about the city?",NEU,,,,,,,,,,,,,
+25,english,Palworld,2024Q4,192,It's really fun. I wish I could have a single character that I could load into my friend's worlds so that I don't have to recreate a character each time. Other than that - I've had fun so far.,,,,,,,,NEU,,,,,,
+26,english,BlackMythWukong,2025Q4,188,"A phenomenal game, and I'm not even near finished yet. It has been a Blast of an experience, loving every moment, even the frustrating ones because I eventually conquer them. Satisfaction.",,,,POS,,,,,,,,,,
+27,english,Sekiro,2024Q1,188,"One of the best Souls-like games, and the easiest, anything can be dodged or parried.
+8/10
+-2 for monkeys and cheese 
+(killed 2 bosses using chess (not intentionally:) and feel incomplete)",POS,,,POS,,,,,,,,,,
+28,english,StardewValley,2026Q3,174,Love this game and have for years. It's been a game I've played since I was a teenager and now well into my mid 20's and would highly recommend to any of my friends or family,,,,,,,,,,,,,,
+29,english,Zomboid,2023Q3,161,"This game is like dementia
+This game is like dementia
+This game is like dementia
+This game is like dementia
+This game is like dementia
+This game is like dementia",,,,,,,,,,,,,,
+30,english,Factorio,2026Q1,158,"Do not buy... Unless you want hours of your life sucked away, a 5 min swap of a power station turns into a 4hour total rebuild of your base. Highly recommend.",POS,,,,,,,,,,,,,
+31,english,HogwartsLegacy,2024Q4,148,"When I try to play the game it gets to customising your character and then the screen is just frozen until it shuts down, payed £15 and for nothing.",,,,,,NEG,,,NEG,,,,,
+32,english,Sekiro,2024Q4,143,There were a few bosses that had me literally punching myself in the head because of how brutal they are until I understood them. October 10th.,,,,NEG,,,,,,,,,,
+33,english,Cyberpunk2077,2026Q3,128,"I've lowk lost track of time because of how fun this damn game is. I think I've replayed this game like 7 times now, its so fun.",,,,,,,,,,,,,,
+34,english,Cyberpunk2077,2025Q4,127,Amazing storytelling and incredibly immersive. Tons of character customization and builds to try out. This game is a must play.,POS,,POS,,,,,,,,,,,
+35,english,StardewValley,2024Q2,125,"I absolutely adore this game, it's so calming and serene perfect for days where i am not feeling well physically or mentally.",,,,,,,,,,,,,,
+36,english,Civ6,2024Q3,117,"No other game can make 4AM feel like 10PM. Caution to anyone that deals with sleep procrastination insomnia.
+So fun.",,,,,,,,,,,,,,
+37,english,StardewValley,2025Q2,106,"My favourite game, always come to this and I have made my friends and families download and play it too :)",,,,,,,,,,,,,,
+38,english,NoMansSky,2023Q4,106,"Its fun to explore the near infinite, procedural generated galaxies as casually or as seriously as I want.",,POS,,,,,,,,,,,,
+39,english,BaldursGate3,2024Q3,103,"BG3 has a great story, and replayability. I also of the characters, and that everything is interactive.",POS,,POS,,,,,,,,,,,
+40,english,HollowKnight,2025Q3,96,"Quickly became my favorite game of all time. all the praise is justified
+
+silksong in 4 days
+",,,,,,,,,,,,,,
+41,english,RimWorld,2025Q1,89,great and very addictive game! also playable on old pcs an d other machines. I recommend!,,,,,,,,,,,POS,,,
+42,english,KCD2,2026Q1,86,Purchased first on PS.  Such a great game had to get it again to play on my UW display,,,,,,,,,,,NEU,,,
+43,english,Zomboid,2024Q3,83,great game not all ways easy like the videos but it is still an amazing game  10/10,,,,NEU,,,,,,,,,,
+44,english,BaldursGate3,2023Q4,83,"really really fun with friends, great game that is insanely replayable. HAVE FUN!!!",,,,,,,,POS,,,,,,
+45,english,Sekiro,2026Q4,80,A masterpiece of a game. The only game that truly perfected that parry mechanic.,POS,,,,,,,,,,,,,
+46,english,RDR2,2026Q3,77,Amazing! Replaying it again on pc recently and holds up very well on ultra :),,,,,POS,,,,,,,,,
+47,english,Zomboid,2024Q4,76,"Spawn in rosewood 
+Friend tells me to press q 
+Gets mauled 
+Dies
+Respawn",,,,,,,,,,,,,,
+48,english,Helldivers2,2026Q4,74,my brother jack likes to play this game but hes better at swimming than me,,,,,,,,,,,,,,
+49,english,Cyberpunk2077,2026Q3,70,"Amazing game, the story got better and better, DLC is amazing as well.",,POS,POS,,,,,,,,,,,
+50,english,RDR2,2023Q4,70,"Great plot, stunning graphics. It feels more like a movie than a game.",,,POS,,POS,,,,,,,,,
+51,english,Terraria,2026Q1,68,Think of eating your favorite food ever and multiply it by about 10x,,,,,,,,,,,,,,
+52,english,Cyberpunk2077,2026Q3,66,first playthrough and go with don’t fear the reaper ending PEAKKK🥹,,,POS,,,,,,,,,,,
+53,english,Civ6,2024Q3,66,"Bad 2k account stuffs.
+no dlc sharing.
+Play anything else instead.",,,,,,,,,,,,,NEG,
+54,english,BlackMythWukong,2024Q4,64,My first time playing a Soulslike game. So hard but fun as well.,,,,NEU,,,,,,,,,,
+55,english,Witcher3,2026Q3,63,"Wonderful remake. Impressive graphics, and everything for free.",,,,,POS,,,,POS,,,,,
+56,english,Hades,2025Q3,63,Amazing game with tons of personality and with a brilliant OST.,,,,,POS,,,,,,,,,
+57,english,Helldivers2,2025Q4,61,"PLS FIX PERFORMANCE ISSUES, SICK OF HARD FREEZING AND CRASHES",,,,,,NEG,,,,NEG,,,,
+58,english,Zomboid,2023Q4,60,Great Game alone even better with friends goodluck survivor!,,,,,,,,POS,,,,,,
+59,english,Sekiro,2023Q3,60,yes tis a gerat game if you give it time and geat good at it,,,,NEU,,,,,,,,,,
+60,english,BaldursGate3,2024Q1,59,I sure do like playing in the dungeons and with the dragons,,POS,,,,,,,,,,,,
+61,english,Witcher3,2023Q4,54,"The best game I have ever played, I recommend it <3 <3",,,,,,,,,,,,,,
+62,english,EldenRing,2024Q2,52,This is by far and away the greatest game ever made.,,,,,,,,,,,,,,
+63,english,Helldivers2,2024Q3,52,The recent buff patch made the game really fun again,,,,POS,,,,,,,,,,
+64,english,StardewValley,2026Q3,51,10/10 this game destroyed my capacity for self care,,,,,,,,,,,,,,
+65,english,NoMansSky,2024Q3,50,Been Playing Since 2018 and the game is so good :),,,,,,,,,,,,,,
+66,english,Witcher3,2026Q2,47,Если в мире и существуют чудеса это одно из них,,,,,,,,,,,,,,
+67,english,KCD2,2025Q4,45,would start a city wide bar fight again 10/10,,,,,,,,,,,,,,
+68,english,RDR2,2025Q4,44,this game has ruined all other games for me.,,,,,,,,,,,,,,
+69,english,RDR2,2025Q1,43,story is amazing! and deff gets u locked in,,,POS,,,,,,,,,,,
+70,english,NoMansSky,2026Q2,43,It is now what they promised before launch.,,,,,,,,,,,,,,
+71,english,Palworld,2026Q4,41,"if you love pokemon ,you loved this game.",,,,,,,,,,,,,,
+72,english,Terraria,2025Q3,38,Minecraft ? Non jamais entendu parler.,,,,,,,,,,,,,,
+73,english,BaldursGate3,2025Q1,38,Easier in my top 3 games of all time!!,,,,,,,,,,,,,,
+74,english,Witcher3,2024Q4,38,Top 5 greatest games ever made easily.,,,,,,,,,,,,,,
+75,english,CitiesSkylines,2025Q2,36,absolutly better than the second one,,,,,,,,,,,,,,
+76,english,Civ6,2025Q4,34,For stretegy games loving players.,,,,,,,,,,,,,,
+77,english,Terraria,2025Q2,33,"amazing game, really recommend :3",,,,,,,,,,,,,,
+78,english,BaldursGate3,2025Q1,33,10/10 better than beating my meat,,,,,,,,,,,,,,
+79,english,HollowKnight,2026Q3,31,too good it was bad but good er,,,,,,,,,,,,,,
+80,english,RDR2,2024Q3,31,One of the best games I played.,,,,,,,,,,,,,,
+81,english,Factorio,2023Q4,30,"Best game to tingle my autism,",,,,,,,,,,,,,,
+82,english,BlackMythWukong,2026Q3,29,Great game and love the story,,,POS,,,,,,,,,,,
+83,english,EldenRing,2024Q3,29,great but lowkey fuck godfrey,,,,,,,,,,,,,,
+84,english,Sekiro,2025Q3,26,really fun and challenging,,,,POS,,,,,,,,,,
+85,english,NoMansSky,2025Q1,25,help I think I’m addicted,,,,,,,,,,,,,,
+86,english,Helldivers2,2024Q3,25,A lot of fun with friends,,,,,,,,POS,,,,,,
+87,english,EldenRing,2024Q3,24,game chalenging but good,,,,NEU,,,,,,,,,,
+88,english,StardewValley,2024Q3,23,I fuckin love this game,,,,,,,,,,,,,,
+89,english,Helldivers2,2025Q4,22,For a brighter future!,,,,,,,,,,,,,,
+90,english,Civ6,2023Q4,22,they should add Hitler,,,,,,,,,,,,,,
+91,english,StardewValley,2026Q1,22,10/10 would recommend.,,,,,,,,,,,,,,
+92,english,Factorio,2024Q4,22,automation overload <3,POS,,,,,,,,,,,,,
+93,english,Terraria,2024Q3,21,Very fun and relaxing,,,,,,,,,,,,,,
+94,english,Terraria,2025Q1,21,i dont like this game,,,,,,,,,,,,,,
+95,english,EldenRing,2026Q2,20,Amazing <3 I love it,,,,,,,,,,,,,,
+96,english,RDR2,2024Q1,20,ur a god mane arthor,,,POS,,,,,,,,,,,
+97,english,HogwartsLegacy,2023Q3,20,Hufflepuff be Lit af,,,,,,,,,,,,,,
+98,english,BaldursGate3,2025Q1,20,karlach is best girl,,,POS,,,,,,,,,,,
+99,english,HollowKnight,2026Q3,19,It's a masterpiece.,,,,,,,,,,,,,,
+100,english,HollowKnight,2025Q1,19,mugs bugs and jitts,,,,,,,,,,,,,,
+101,english,RDR2,2026Q1,18,just the best game,,,,,,,,,,,,,,
+102,english,HogwartsLegacy,2024Q3,18,yer a wizard 'arry,,,,,,,,,,,,,,
+103,english,Terraria,2025Q1,18,плакал когда какал,,,,,,,,,,,,,,
+104,english,EldenRing,2025Q3,17,9/10 very good :D,,,,,,,,,,,,,,
+105,english,Palworld,2026Q1,17,pokemon with guns,,,,,,,,,,,,,,
+106,english,Terraria,2024Q4,15,"very good game
+",,,,,,,,,,,,,,
+107,english,EldenRing,2023Q3,15,Fanstatic Games,,,,,,,,,,,,,,
+108,english,Helldivers2,2025Q1,14,For Democracy!,,,,,,,,,,,,,,
+109,english,Sekiro,2026Q3,14,"best game oat
+",,,,,,,,,,,,,,
+110,english,EldenRing,2025Q4,13,PEEAAKKK!!!!!,,,,,,,,,,,,,,
+111,english,StardewValley,2026Q3,13,Love so muchh,,,,,,,,,,,,,,
+112,english,Helldivers2,2026Q2,13,fix your game,,,,,,,,,,,,,,
+113,english,Terraria,2025Q1,12,Yes very fun,,,,,,,,,,,,,,
+114,english,HollowKnight,2023Q3,12,path of pain,,NEU,,,,,,,,,,,,
+115,english,HollowKnight,2026Q2,12,The greatest,,,,,,,,,,,,,,
+116,english,Terraria,2023Q3,12,"play it now
+",,,,,,,,,,,,,,
+117,english,Factorio,2025Q2,12,fun gameplay,POS,,,,,,,,,,,,,
+118,english,EldenRing,2024Q1,10,Elden Ring,,,,,,,,,,,,,,
+119,english,NoMansSky,2024Q3,10,Very nice.,,,,,,,,,,,,,,
+120,english,Zomboid,2025Q4,10,"very fun
+",,,,,,,,,,,,,,
+121,english,Terraria,2026Q2,9,very ggod,,,,,,,,,,,,,,
+122,english,Helldivers2,2024Q4,9,Democracy,,,,,,,,,,,,,,
+123,english,Zomboid,2024Q3,9,good game,,,,,,,,,,,,,,
+124,english,Helldivers2,2025Q3,9,good game,,,,,,,,,,,,,,
+125,english,HollowKnight,2023Q3,9,Good Game,,,,,,,,,,,,,,
+126,english,Helldivers2,2025Q3,8,fun game,,,,,,,,,,,,,,
+127,english,EldenRing,2026Q3,7,#goated,,,,,,,,,,,,,,
+128,english,Factorio,2024Q3,7,is good,,,,,,,,,,,,,,
+129,english,Terraria,2026Q2,7,fishing,NEU,,,,,,,,,,,,,
+130,english,StardewValley,2025Q1,6,decent,,,,,,,,,,,,,,
+131,english,Helldivers2,2025Q2,6,boring,,,,,,,,,,,,,,
+132,english,BaldursGate3,2024Q1,5,10/10,,,,,,,,,,,,,,
+133,english,RDR2,2026Q3,5,dutch,,,NEU,,,,,,,,,,,
+134,english,Cyberpunk2077,2025Q4,5,good.,,,,,,,,,,,,,,
+135,english,BaldursGate3,2025Q4,5,boobs,,,,,,,,,,,,,,
+136,english,HollowKnight,2025Q3,4,good,,,,,,,,,,,,,,
+137,english,RDR2,2026Q4,4,love,,,,,,,,,,,,,,
+138,english,CitiesSkylines,2024Q3,4,good,,,,,,,,,,,,,,
+139,english,Witcher3,2025Q4,4,good,,,,,,,,,,,,,,
+140,english,HollowKnight,2025Q4,4,GOTY,,,,,,,,,,,,,,
+141,english,EldenRing,2026Q3,4,good,,,,,,,,,,,,,,
+142,english,Terraria,2025Q2,3,โหด,,,,NEU,,,,,,,,,,
+143,english,RDR2,2024Q1,3,fun,,,,,,,,,,,,,,
+144,english,StardewValley,2023Q4,3,Gud,,,,,,,,,,,,,,
+145,english,RDR2,2026Q1,3,wow,,,,,,,,,,,,,,
+146,english,EldenRing,2026Q1,2,:),,,,,,,,,,,,,,
+147,english,StardewValley,2024Q2,1,⁠,,,,,,,,,,,,,,
+148,english,RimWorld,2026Q2,0,,,,,,,,,,,,,,,
+149,english,Hades,2025Q4,0,,,,,,,,,,,,,,,
+150,schinese,Sekiro,2026Q1,811,"终于打通关了，历时两个月，一周目应该是70多个小时，手残党玩这个游戏只能说是物超所值，花同样的钱享受双倍的游玩时间（挨双倍的打）。
+
+所有精英和BOSS，除了怨鬼想逃课，但实在跳不上墙没逃课成功，其余都是硬打过去的。
+个人觉得打得最爽的是蝴蝶夫人，弦一郎，铁炮要塞的蜈蚣，水生凛，破戒僧。
+
+手残党打这游戏是什么体验：出门就能解锁起死回生成就，冥助概率常年低于10%，npc常年都在咳，每次打boss前都赶紧清空身上的钱和经验值，什么死亡惩罚，只要我一直死，那就没有惩罚。
+
+其实玩之前我是做好了足够的心理准备的，我觉得我唯一的优点就是有耐心。除了前期平田宅邸打蚺蛇重藏那里破防想放弃，那里真的负反馈拉满，成堆的小怪，没有完美暗杀路线，怪又不会打，每次千辛万苦地跑过去被怪一刀送回家，直接把我气哭，开始怀疑人生，我是现实生活不够苦吗还要到游戏里来受苦，然后就搁置了一段时间，后面还是因为不甘心又回来继续受虐。不得不说打过蝴蝶夫人后我才开始真正体验到整个游戏的乐趣。
+
+极致的减法，纯粹的战斗爽，不用考虑那么多，技能只有那么几个，反正死了后就是再来。第一次我可能只坚持两招，第二次我能挺过十几招，每一次死亡都在期待下一次有所进步，每次微小的进步汇成斩杀的红点，最终战胜boss后带来的成就感真的是无与伦比。
+
+除了战斗我觉得剧情和地图设计也做到了尽善尽美，虽然我前期一直在迷路，掉落悬崖。但是当我把地图的传送点开得差不多的时候，才发现地图原来设计得如此精妙，峰回路转间发现这个地方似曾相识，原来之前就在它的对面或者是上面。通过空间的复杂交错以及纵深将很小的地图营造出史诗感。剧情描写不多，但是我过完后至少知道大致讲了个什么故事，深入探究的话也是有可挖掘的点，三个结局我最喜欢的是复归常人，这个结局中的狼不再只是唯命是从的忍者，他做出了自己的选择。
+
+总之就是要夸的点好多，但是无奈我语文不及格，感谢这个游戏陪伴了我两个月。
+",POS,POS;NEG,POS,POS;NEG,,,,,POS,,,,,
+151,schinese,Witcher3,2024Q3,574,"[b]完全不像话的游戏！！[/b] 
+优点：1、剧情优秀，文本精良，配音认真。2、闪避手感NB，比某狼好。
+[i]（我是操作党和松鼠党，这款游戏我点差评的原因在于手感稀烂。）[/i] 
+
+1、没有键位新手引导，甚至没有告诉你键盘上的各个按键到底是做什么用的。
+2、完美格挡的手感很烂，触发时机、特定对象和条件全部未知，做了不如不做，个人理解是本来想做振刀后来干脆就忘了这回事。
+3、骑马手感烂的一匹，马会被任何东西挡住，导致你去往一个地方的速度慢上加慢，同时，自动寻路也是摆设，遇到岔路永远走错的那条。
+4、键位设计有问题，没有屏蔽两功能键一起按下触发电脑系统快捷键的问题。就比如，重击是shift+LMB，闪避是alt，你只要有一个按键松开慢了，就会把你的输入法切掉，让你罚站被打死。
+5、怪物攻击完全没有规避条件，全都是地形战神，群殴玩家只有死路一条。
+6、建模问题很大，跳进河里找东西要找半天上岸的地方，跑着跑着就被绊到脚。
+7、人物机动性完全不像话，需要有半秒多的延迟，前摇后摇以上就是一秒半，卡罚站记伤，无法打断。
+8、各项数值偏差严重，支线比主线还难，但是你需要做支线任务来提高等级，以便去做主线任务。各种武器装备的等级限制也很刁钻，4级一上来先啥也不给你，给你一个限制11级的盔甲和武器。
+9、逆天Bug，作为RPG竟然任务地点标错。",POS;NEG,,POS,NEG,POS;NEG,NEG,NEG,,,,,,,
+152,schinese,RimWorld,2023Q3,536,"评测：为什么不能把犯人的脊椎打断，用锁链锁住犯人的锁骨？一个人押送4个跑了一个，伤心
+好消息xdm，找到办法了，先四肢装木腿再移除，人就失去操作和行动能力了，唯一问题就是要喂饭和要人搬运，好处是不管怎么心情差都不会狂暴，因为它站都站不起来
+
+冷笑话：
+你有两个超凡仿生眼，你看到有几个敌人了吗
+来袭的有5个人，两个反曲弓一个匕首一个大栓
+不，那里没有人，只有十几个器官在晃来晃去，现在开火！
+
+仓库的角落总是堆着一堆器官，你有什么头绪吗？
+貌似每次去分基地都可以带一些回来，老大说是跟别的派系买的
+可是我是搬东西的，去分基地的空投舱和远征队没带过什么东西去啊，每次远征队去只会带一些哇哟粉和药草，分基地我去过，那边常年不住人的，只有一间小房子和一个5个床位的囚房，那边甚至没有食物来源，全部食物都是运过去放在冷库里面存着的
+那分基地回来的一般会拿什么东西呢
+一般就只有器官，和一些奇怪的皮，没什么隔温能力也不坚韧，我想起来了，每次俘获的囚犯都会押送过去，老大说是去卖掉了，而且每次都是老大和Ava不是Ava一起去，总是老大先回来，等几天再去把Ava不是Ava接回来，顺便把器官啥的带回来
+..........我想这个话题我们还是不要继续下去好了，一起去喝瓶啤酒吃点巧克力吧",NEU,,,,,,,,,,,,,
+153,schinese,RDR2,2024Q3,426,说不出来哪儿好玩，但我觉得对马岛沉浸感做的还不错的，这个沉浸感更是顶中顶。和其他游戏同样是做任务，但他就是没有任何会破坏沉浸感的提示，玩的时候要不是不认路我都想把地图给关了，在这里面跑图一点也不无聊，慢慢看风景骑马打猎看别的帮派劫人，然后做任务做着做着一个下午过去了。你说这游戏哪儿好玩，我倒觉得可玩性上就是很普通的水平；你问我剧情，我刚玩七个小时，都没看多少；你问我他到底强在哪里？我只能告诉你三个字，“沉浸感”。从来没有游戏能做到的以假乱真的沉浸感，他都不是什么T0或者T1。而是我从来没有从其他游戏里真正体验到过的沉浸感，以至于哪怕是和其他游戏一样做任务看剧情，但大表哥丝毫不会让我觉得无聊厌烦。玩着玩着甚至不觉得他是游戏，而是真的在扮演亚瑟去处理各种问题，琐事。无数细节打磨出来的沉浸感，才是大表哥真正和其他游戏区别出来的原因，类似的感觉我只在玩美末体验过。线性游戏相比开放世界做沉浸感有先天优势，但能把开放世界游戏做到这种地步，世间只此一份。,NEG,POS,POS,,POS,,POS,,,,,,,
+154,schinese,StardewValley,2024Q4,295,"献祭流比起joja流差远了，除了季节没有一点物品获取地点的提示，比起joja只多了一点鸡毛奖励和没啥用的好感度，甚至前期需要的光辉戒指还要收集到秋天的鱼才能获得。另外错过收集的惩罚大的离谱，直接等一年，最容易因为季节而错过的sb农作物收集的奖励还tm是最重要的温室,不知道这条线除了祝尼魔还有什么意思。另外还有一大堆细节上的错误，如节日后几天触发的固定对话仍然说是昨天，还有克里特发现你钓到铜锭也跑来和你说是挖到的。。。甚至连秋天的天气节目都是把明天狂风大作说成是今天。初期的体力值和时间极度缺乏（其实后期也缺时间），却连野外的采集物在周六晚上刷新这样的教程提示都没有。还有。。。沙漠节好累",,NEG,,NEG,,NEG,NEG,,,,,,,
+155,schinese,Witcher3,2023Q3,287,"⣿⣿⣿⠟⠛⠛⠻⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⡟⢋⣩⣉⢻
+⣿⣿⣿⠀⣿⣶⣕⣈⠹⠿⠿⠿⠿⠟⠛⣛⢋⣰⠣⣿⣿⠀⣿
+⣿⣿⣿⡀⣿⣿⣿⣧⢻⣿⣶⣷⣿⣿⣿⣿⣿⣿⠿⠶⡝⠀⣿
+⣿⣿⣿⣷⠘⣿⣿⣿⢏⣿⣿⣋⣀⣈⣻⣿⣿⣷⣤⣤⣿⡐⢿
+⣿⣿⣿⣿⣆⢩⣝⣫⣾⣿⣿⣿⣿⡟⠿⠿⠦⠀⠸⠿⣻⣿⡄⢻
+⣿⣿⣿⣿⣿⡄⢻⣿⣿⣿⣿⣿⣿⣿⣿⣶⣶⣾⣿⣿⣿⣿⠇⣼
+⣿⣿⣿⣿⣿⣿⡄⢿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⡟⣰
+⣿⣿⣿⣿⣿⣿⠇⣼⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⢀⣿
+⣿⣿⣿⣿⣿⠏⢰⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⢸⣿
+⣿⣿⣿⣿⠟⣰⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⠀⣿
+⣿⣿⣿⠋⣴⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⡄⣿
+⣿⣿⠋⣼⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⡇",,,,,,,,,,,,,,
+156,schinese,HogwartsLegacy,2025Q1,233,有说NPC丑的，我咋觉得还行呢？同学老师没有说哪个长得跟星鸣特工那种刻板印象PROMAX的，充其量也就算教科书上介绍某国人民插图级别的刻板印象。总不能人人都长蒂法爱丽丝那样吧，B站一堆美化MOD个个网红脸，主角人均白头发尖下巴面粉脸，真看不腻吗兄弟们？还有说LGBT的，是有拉拉也有变性的，人家充其量提一嘴也没说搁那复读说我咋咋受歧视了，还有拿少数族裔说事的，有黑人有白人有黄种人不挺正常的，也没说给你个任务让你给哪个族裔举旗去，原著少数族裔也不是没有也没听说咋地。,,,POS,,POS,,,,,,,,,
+157,schinese,StardewValley,2024Q3,156,"妈妈，人生要真是星露谷就好了.
+随时可以到达的海边，送出礼物就能获得的友谊，付出努力就一定会有收获，失败了也只是掉东西，永远有再来的机会。而且就算什么也不干每天躺在床上，评定等级的时候爷爷也只是希望你开心。
+星露谷就像个小小的世外桃源，我躲进去好像就不用面对生活的那些困难了，但我也知道，我不可能呆在桃源一辈子。",,,POS,POS,,,,,,,,,,
+158,schinese,RDR2,2025Q3,146,其实这是我第二次打开大表哥2，第一次因为前期没搞懂怎么玩于是弃坑了很久，但最近无聊的时候慢慢玩才体会到大表哥2的魅力，当你是冲着这个游戏的名气来的且感觉游戏玩不下去的话，不妨先放在一边等你无聊或有很多闲暇的时间的时候再打开，那个时候当你慢慢沉浸在西部的开放世界中你就能体会到这个游戏的名副其实,,POS,,,,,NEG,,,,,,,
+159,schinese,EldenRing,2024Q2,128,好玩爱玩好玩爱玩好玩爱玩好玩爱玩好玩爱玩好玩爱玩好玩爱玩好玩爱玩好玩爱玩好玩爱玩好玩爱玩好玩爱玩好玩爱玩好玩爱玩好玩爱玩好玩爱玩好玩爱玩好玩爱玩好玩爱玩好玩爱玩好玩爱玩好玩爱玩好玩爱玩好玩爱玩好玩爱玩好玩爱玩好玩爱玩好玩爱玩好玩爱玩好玩爱玩好玩爱玩好玩爱玩,,,,,,,,,,,,,,
+160,schinese,Helldivers2,2025Q2,92,"跟风打个差评吧，纪念一下这样的日子，由于疾病，我无法来保护超级上海，但看到世界人民众志成城真的很让人动容.
+可惜游戏官方似乎不乐于看到这种情况出现，执意要与玩家的意志作对，真让人难过。",,,,,,,,,,,,,,
+161,schinese,Palworld,2026Q1,79,帕鲁大陆上的我不必抓紧每一天的时间去跑图 去找建材 去抓帕鲁 帮帕鲁配种，我可以 在基地里看着帕鲁们 发一整天呆 这个节奏可以由我掌控（并没有不压榨帕鲁的意思,,,,POS,,,,,,,,,,
+162,schinese,RDR2,2025Q4,75,"神中神,无论是剧情还是联机都无可挑剔,完美的再现了西部世界的野蛮,混乱却遍地是黄金的荒唐
+游戏对细节的把控可谓到了吹毛求疵的地步
+唯一可惜的是亚瑟",,POS,POS,,POS,,,POS,,,,,,
+163,schinese,KCD2,2025Q3,74,自由度非常高的一款中世纪剧情游戏，不再是一味的拔剑战斗过剧情（1v2还能过过招，1v3一身极品能打过），没有第三人称很不适应，标速调最低才不会特别晕,POS,,NEU,NEU,,,NEG,,,,,,,
+164,schinese,Sekiro,2024Q2,70,当你最后在芦苇荡里击败了曾经的剑圣，弹尽粮绝和最后的红点忍杀真的有一种绝世高手之间大战完的爽感，相信我，喜欢武侠打斗你一定会爱上这款游戏的。,POS,,,,,,,,,,,,,
+165,schinese,Hades,2025Q3,62,"武器就这么点吗？，武器真的太少了，我还是喜欢多点武器的好,本来以为升级武器能掉一点结果就那样，不是因为我打折入的我一定会嘛人",,NEG,,NEG,,,,,NEG,,,,,
+166,schinese,Civ6,2026Q2,61,玩着玩着直接坐了玩一天，我去呀，还真可以啊，挺好玩的，就是节奏比较慢，等打完了满满成就感。慢慢的统治世界，简直就是秦始皇。,,,,POS;NEG,,,,,,,,,,
+167,schinese,Cyberpunk2077,2023Q4,59,老子上班已经很累了，你个B游戏就不能搞个HAPPY ED吗！上班压抑一天完事我休息再压抑一天？我他妈的谢谢你CDPR!,,,NEG,,,,,,,,,,,
+168,schinese,RDR2,2026Q2,51,"玩的第一款3A，这一度导致我后续玩别的骑马类型的游戏都感觉非常潦草。
+比起游戏，他更像是我的一位老友",POS,,,,,,,,,,,,,
+169,schinese,RDR2,2025Q2,50,坚决抵制新用户条款！在修改条款之前绝不打好评！卸载游戏！明明如此好的游戏却被这些霸王条款给毁了！！！,,,,,,,,,,,,,NEG,
+170,schinese,NoMansSky,2023Q4,50,"能开着基地飞就离谱……但是我喜欢！！！
+[spoiler]已经加入人联开上巨像了[/spoiler]",POS,,,,,,,,,,,,,
+171,schinese,RDR2,2025Q3,47,当看过了剧透，在看见亚瑟染上肺结核那匹狼时，你真的会为那匹鹿的出现成为一名真正的西部大善人！！,,,POS,,,,,,,,,,,
+172,schinese,Terraria,2024Q2,46,Steam平台历史上第一个破百万“好评如潮”的游戏，还有什么要多说的吗？伟大！无需多言！！！,,,,,,,,,,,,,,
+173,schinese,RDR2,2026Q1,45,怎么说呢 R星必出精品 电子阳痿没啥能玩的了 新玩家还是老玩家可以等GTA6 过度一下啦！,,,,,,,,,,,,,,
+174,schinese,KCD2,2025Q2,37,一开始很劝退，但是相信我，一定要坚持下去，熬过新手阶段就会很爽，真的狠好玩,,,,POS;NEG,,,,,,,,,,
+175,schinese,RDR2,2026Q2,35,我的一位朋友，亚瑟·摩根留在了这里，他是一个好人，只是他没意识到罢了。,,,POS,,,,,,,,,,,
+176,schinese,Palworld,2024Q4,34,"好玩，真希望宝可梦能多去学学
+——来自小黑盒用户用魔法打敗魔法的评价",,,,,,,,,,,,,,
+177,schinese,Zomboid,2026Q2,34,玩法不错、联机依托、产能不足，一个想要深玩需要自己改来改去的sb游戏,POS,NEG,,,,,,NEG,,,,,,
+178,schinese,EldenRing,2026Q4,33,很符合我对剑与魔法的幻想，一段好的冒险总会在结束的时候想到它的开头,,,,,,,,,,,,,,
+179,schinese,NoMansSky,2024Q4,32,没想到这么好玩，估计是人生游戏了，继续更新啊Hello Game,,,,,,,,,,,,,,
+180,schinese,Terraria,2023Q3,29,你说得对，但是泰拉瑞亚是一款单机沙盒开发世界冒险rpg神作,,,,,,,,,,,,,,
+181,schinese,NoMansSky,2026Q3,28,"好玩, 但资源种类太多, 采集很累, 我玩不下去了...",,,,NEG,,,,,,,,,,
+182,schinese,Sekiro,2026Q4,26,前无古人后无来者之神作，速速重启工程：只狼：龙之还乡,,,,,,,,,,,,,,
+183,schinese,NoMansSky,2025Q4,26,很好玩的游戏，很良心的游戏厂商，就是建筑上限有点烦。,NEG,,,,,,,,POS,,,,,
+184,schinese,BaldursGate3,2024Q1,25,冬促10%off入手，评价为：货真价实的GOTY。,,,,,,,,,,,,,,
+185,schinese,NoMansSky,2025Q1,23,"神作，无需多言
+算了我多言一句，太几把上瘾了",,,,,,,,,,,,,,
+186,schinese,RDR2,2024Q3,23,很好玩的游戏，使我的屁股旋转----爱来自瓷器,,,,,,,,,,,,,,
+187,schinese,StardewValley,2024Q1,22,"拜托了，请让我明天醒来时穿越进我的存档里吧
+",,,,,,,,,,,,,,
+188,schinese,HollowKnight,2023Q3,21,喜欢受苦的有福了，真的很练心态，也真的上头,,,,POS,,,,,,,,,,
+189,schinese,RDR2,2023Q4,21,垃圾r星 一个启动器都做不好还不如王者荣耀,,,,,,NEG,,,,,,,,
+190,schinese,StardewValley,2025Q4,21,"星露谷永远会有下一个春天...
+
+你也是！",,,,,,,,,,,,,,
+191,schinese,BlackMythWukong,2024Q4,21,不管怎么说，游戏质量肯定配得上年底最佳:),,,,,,,,,,,,,,
+192,schinese,EldenRing,2024Q1,17,"前有骗子
+
+
+环就是电子威哥",,,,,,,,,,,,,,
+193,schinese,Helldivers2,2024Q3,16,只要箭头不犯病，我们就还是好朋友,,,,,,,,,,,,,,
+194,schinese,StardewValley,2024Q1,16,有没有一起联机玩种田游戏的T T,,,,,,,,NEU,,,,,,
+195,schinese,Helldivers2,2024Q2,15,很好的游戏使我点赞旋转180°,,,,,,,,,,,,,,
+196,schinese,Terraria,2025Q2,15,孩子们，我还能玩到1.4.5吗,,,,,,,,,,,,,,
+197,schinese,EldenRing,2023Q3,14,不要阻止我当艾尔登之王！！！,,,,,,,,,,,,,,
+198,schinese,StardewValley,2026Q2,14,真不赖，内容要是更丰富就好了,,NEG,,,,,,,,,,,,
+199,schinese,RDR2,2024Q1,14,心中永遠的第一名 殺bgta,,,,,,,,,,,,,,
+200,schinese,StardewValley,2026Q3,13,"good game
+
+",,,,,,,,,,,,,,
+201,schinese,StardewValley,2026Q3,12,好玩，爱玩，爱来自鹈鹕镇,,,,,,,,,,,,,,
+202,schinese,Helldivers2,2026Q3,12,超级地球是支柱！！！！！,,,,,,,,,,,,,,
+203,schinese,BlackMythWukong,2025Q4,12,剧情是真好看，怪是真的粪,NEG,,POS,,,,,,,,,,,
+204,schinese,Civ6,2023Q4,12,"相当可以新手还需要多玩
+",,,,,,,,,,,,,,
+205,schinese,Terraria,2023Q4,12,非常好游戏，使我的肝硬化,,,,,,,,,,,,,,
+206,schinese,EldenRing,2024Q1,11,很好玩，很折磨，很气人,,,,NEG,,,,,,,,,,
+207,schinese,EldenRing,2024Q3,11,太好玩了，根本停不下来,,,,,,,,,,,,,,
+208,schinese,BlackMythWukong,2025Q2,11,猴子，可见过我的宝贝？,,,,,,,,,,,,,,
+209,schinese,NoMansSky,2023Q3,11,这是我最喜欢的太空游戏,,,,,,,,,,,,,,
+210,schinese,Hades,2026Q1,11,可以摸狗狗！！！好耶！,,POS,,,,,,,,,,,,
+211,schinese,RDR2,2023Q4,11,woshisahbio,,,,,,,,,,,,,,
+212,schinese,Helldivers2,2025Q4,11,神人运营，苟史战争系统,NEG,,,,,,,,,,,,,
+213,schinese,StardewValley,2025Q2,10,"超级好玩机器推荐
+",,,,,,,,,,,,,,
+214,schinese,BlackMythWukong,2025Q3,10,支持国产第一位大学生,,,,,,,,,,,,,,
+215,schinese,Terraria,2026Q2,10,突击狗来袭。。。。。,,,,,,,,,,,,,,
+216,schinese,RDR2,2025Q1,10,我是**，我就爱玩🥴,,,,,,,,,,,,,,
+217,schinese,RDR2,2026Q1,10,"goodgood
+",,,,,,,,,,,,,,
+218,schinese,Cyberpunk2077,2024Q4,10,最有沉浸感的游戏之一,,,,,,,,,,,,,,
+219,schinese,Cyberpunk2077,2024Q2,10,"感觉玩得不是很上瘾
+",,,,,,,,,,,,,,
+220,schinese,Sekiro,2025Q3,10,呯呯嗙嗙，男人的浪漫,POS,,,,,,,,,,,,,
+221,schinese,Factorio,2025Q2,10,中国猪子最爱的游戏~,,,,,,,,,,,,,,
+222,schinese,EldenRing,2025Q2,9,一部波澜壮阔的史诗,,,,,,,,,,,,,,
+223,schinese,Helldivers2,2026Q4,9,"bulashi
+",,,,,,,,,,,,,,
+224,schinese,StardewValley,2023Q4,9,非常适合的养老游戏,,,,,,,,,,,,,,
+225,schinese,Helldivers2,2025Q4,9,把我的加特林端上来,,,,,,,,,,,,,,
+226,schinese,Terraria,2026Q1,9,Very good,,,,,,,,,,,,,,
+227,schinese,KCD2,2025Q4,8,还可以，有意思呀,,,,,,,,,,,,,,
+228,schinese,Terraria,2026Q1,8,"开荒的快乐‘
+",,POS,,,,,,,,,,,,
+229,schinese,Witcher3,2024Q4,8,挺好DLC我都有,,,,,,,,,,,,,,
+230,schinese,KCD2,2026Q2,8,缺点：bug屌多,,,,,,NEG,,,,,,,,
+231,schinese,EldenRing,2026Q1,8,伟大，无需多言。,,,,,,,,,,,,,,
+232,schinese,Zomboid,2025Q2,8,66666666,,,,,,,,,,,,,,
+233,schinese,Hades,2024Q4,8,巨好玩的肉鸽游戏,,,,,,,,,,,,,,
+234,schinese,StardewValley,2024Q4,8,神中神，不多赘述,,,,,,,,,,,,,,
+235,schinese,HollowKnight,2024Q1,7,神作，无需多言,,,,,,,,,,,,,,
+236,schinese,StardewValley,2025Q3,7,真正完美的游戏,,,,,,,,,,,,,,
+237,schinese,Civ6,2025Q4,7,"传奇耐玩王
+",,,,,,,,,,,,,,
+238,schinese,BaldursGate3,2024Q3,7,神作无需多言！,,,,,,,,,,,,,,
+239,schinese,StardewValley,2025Q2,7,好玩爱玩喜欢玩,,,,,,,,,,,,,,
+240,schinese,BlackMythWukong,2025Q1,6,黑神话 万岁,,,,,,,,,,,,,,
+241,schinese,Witcher3,2024Q2,6,神作，算吗？,,,,,,,,,,,,,,
+242,schinese,BlackMythWukong,2024Q4,6,大西北那你们,,,,,,,,,,,,,,
+243,schinese,EldenRing,2024Q1,6,"good
+",,,,,,,,,,,,,,
+244,schinese,Witcher3,2023Q4,6," good
+",,,,,,,,,,,,,,
+245,schinese,StardewValley,2025Q1,6,"上瘾上瘾
+",,,,,,,,,,,,,,
+246,schinese,BlackMythWukong,2025Q1,6,美味无需多说,,,,,,,,,,,,,,
+247,schinese,Palworld,2025Q1,5,好玩！！！,,,,,,,,,,,,,,
+248,schinese,HollowKnight,2025Q4,5,我爱眺眺乐,,,,,,,,,,,,,,
+249,schinese,RimWorld,2026Q2,5,好玩awa,,,,,,,,,,,,,,
+250,schinese,Palworld,2026Q4,5,挺有意思的,,,,,,,,,,,,,,
+251,schinese,Terraria,2025Q1,5,真good,,,,,,,,,,,,,,
+252,schinese,Terraria,2026Q3,5,很棒的游戏,,,,,,,,,,,,,,
+253,schinese,Helldivers2,2026Q3,4,RJ游戏,,,,,,,,,,,,,,
+254,schinese,HollowKnight,2024Q3,4,nice,,,,,,,,,,,,,,
+255,schinese,StardewValley,2024Q4,4,good,,,,,,,,,,,,,,
+256,schinese,StardewValley,2025Q3,4, 牛逼。,,,,,,,,,,,,,,
+257,schinese,Witcher3,2025Q1,4,确实好玩,,,,,,,,,,,,,,
+258,schinese,Palworld,2024Q4,4,"可爱
+",,,,,POS,,,,,,,,,
+259,schinese,Civ6,2025Q3,4,"好玩
+",,,,,,,,,,,,,,
+260,schinese,RimWorld,2023Q3,4,DEEE,,,,,,,,,,,,,,
+261,schinese,EldenRing,2026Q1,4,非常好玩,,,,,,,,,,,,,,
+262,schinese,RimWorld,2025Q1,4,还不错。,,,,,,,,,,,,,,
+263,schinese,Terraria,2026Q3,4,挺好AO,,,,,,,,,,,,,,
+264,schinese,Civ6,2023Q3,3,HAO,,,,,,,,,,,,,,
+265,schinese,HollowKnight,2024Q4,3,爱死了,,,,,,,,,,,,,,
+266,schinese,Terraria,2025Q3,3,还可以,,,,,,,,,,,,,,
+267,schinese,RDR2,2026Q3,3,"夯
+",,,,,,,,,,,,,,
+268,schinese,BlackMythWukong,2024Q4,3,无敌了,,,,,,,,,,,,,,
+269,schinese,KCD2,2026Q2,3,我饿了,,,,,,,,,,,,,,
+270,schinese,EldenRing,2026Q2,3,百斯特,,,,,,,,,,,,,,
+271,schinese,RDR2,2026Q3,2,好玩,,,,,,,,,,,,,,
+272,schinese,BlackMythWukong,2024Q4,2,不错,,,,,,,,,,,,,,
+273,schinese,BlackMythWukong,2025Q3,2,顶尖,,,,,,,,,,,,,,
+274,schinese,CitiesSkylines,2026Q4,2,好玩,,,,,,,,,,,,,,
+275,schinese,Sekiro,2024Q3,2,好玩,,,,,,,,,,,,,,
+276,schinese,Zomboid,2026Q4,2,好玩,,,,,,,,,,,,,,
+277,schinese,StardewValley,2026Q1,2,ee,,,,,,,,,,,,,,
+278,schinese,Palworld,2025Q3,2,好玩,,,,,,,,,,,,,,
+279,schinese,BaldursGate3,2024Q4,2,好玩,,,,,,,,,,,,,,
+280,schinese,Palworld,2024Q3,2,NB,,,,,,,,,,,,,,
+281,schinese,RDR2,2025Q2,2,好玩,,,,,,,,,,,,,,
+282,schinese,Cyberpunk2077,2026Q3,2,好玩,,,,,,,,,,,,,,
+283,schinese,CitiesSkylines,2024Q4,2,就熬,,,,,,,,,,,,,,
+284,schinese,StardewValley,2025Q4,2,好玩,,,,,,,,,,,,,,
+285,schinese,Sekiro,2025Q1,2,好玩,,,,,,,,,,,,,,
+286,schinese,BaldursGate3,2024Q3,2,很好,,,,,,,,,,,,,,
+287,schinese,Palworld,2026Q1,2,不错,,,,,,,,,,,,,,
+288,schinese,Cyberpunk2077,2026Q4,2,好玩,,,,,,,,,,,,,,
+289,schinese,StardewValley,2026Q4,2,好玩,,,,,,,,,,,,,,
+290,schinese,Sekiro,2024Q4,2,好玩,,,,,,,,,,,,,,
+291,schinese,Zomboid,2025Q1,1,❤,,,,,,,,,,,,,,
+292,schinese,StardewValley,2024Q3,1,1,,,,,,,,,,,,,,
+293,schinese,Cyberpunk2077,2025Q3,1,6,,,,,,,,,,,,,,
+294,schinese,Cyberpunk2077,2024Q1,1,晕,,,,,,,,,,,,,,
+295,schinese,Zomboid,2024Q3,1,好,,,,,,,,,,,,,,
+296,schinese,Hades,2023Q3,1,好,,,,,,,,,,,,,,
+297,schinese,Sekiro,2025Q3,1,好,,,,,,,,,,,,,,
+298,schinese,Witcher3,2024Q1,1,6,,,,,,,,,,,,,,

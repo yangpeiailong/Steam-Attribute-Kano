@@ -1,0 +1,9 @@
+﻿length_bucket,language,reviews,no_label_rate,labels_per_review
+<10,english,9456,0.9919,0.008
+<10,schinese,25661,0.9474,0.055
+10-29,english,12261,0.915,0.09
+10-29,schinese,14173,0.7383,0.329
+30-99,english,14064,0.7,0.396
+30-99,schinese,6623,0.3808,1.105
+100+,english,14219,0.2291,2.026
+100+,schinese,3543,0.2049,2.797

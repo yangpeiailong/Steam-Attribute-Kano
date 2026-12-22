@@ -1,0 +1,30 @@
+{
+  "rows": 29999,
+  "must_be_attributes": [
+    "A05",
+    "A06",
+    "A07",
+    "A08",
+    "A11"
+  ],
+  "other_attributes": [
+    "A01",
+    "A02",
+    "A03",
+    "A04",
+    "A09",
+    "A10",
+    "A12"
+  ],
+  "mb_fail_share": 0.04553485116170539,
+  "pos_other_mean": 0.4062135404513484,
+  "neg_other_mean": 0.10410347011567052,
+  "features": 51,
+  "bootstrap_replicates": 500,
+  "slope_pos_other_without_failure": 1.3655189041796016,
+  "interaction_pos_other": -0.3179820054171937,
+  "slope_pos_other_with_failure": 1.047536898762408,
+  "interaction_neg_other": 0.6808996893177547,
+  "mb_fail_main": -1.6373498675454725,
+  "note": "A negative interaction means one extra positive mention of a non-must-be attribute is worth less when a must-be attribute has failed in the same review; the slope columns give the two values."
+}

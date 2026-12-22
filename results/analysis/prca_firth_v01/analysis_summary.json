@@ -1,0 +1,31 @@
+{
+  "rows": 29999,
+  "games": 10,
+  "quarters": 4,
+  "recommend_rate": 0.9546651555051835,
+  "no_label_reviews": 21150,
+  "features": 46,
+  "dropped_thin_dummies": {
+    "A02:NEU": 24,
+    "A05:NEU": 19,
+    "A06:NEU": 10,
+    "A07:NEU": 22,
+    "A09:NEU": 23,
+    "A10:NEU": 9,
+    "A13:POS": 5,
+    "A13:NEG": 18,
+    "A13:NEU": 1,
+    "A14:NEG": 22,
+    "A14:NEU": 1
+  },
+  "dropped_constant_controls": [
+    "written_during_early_access"
+  ],
+  "estimated_dummies": 31,
+  "bootstrap_replicates": 500,
+  "seed": 20261217,
+  "typology_rule": "leaning from bootstrap sign-share (>=0.80) of penalty-reward",
+  "estimator": "firth",
+  "max_abs_coef": 84.37495839820761,
+  "clusters_with_extreme": 0
+}

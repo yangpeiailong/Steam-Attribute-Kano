@@ -1,0 +1,29 @@
+{
+  "all": {
+    "rows": 100000,
+    "features": 69,
+    "slope_pos_other_without_failure": 1.5561050904971845,
+    "slope_pos_other_with_failure": 1.8630022130957533,
+    "interaction_pos_other": 0.30689712259856894,
+    "interaction_neg_other": 1.3182156578194129,
+    "mb_fail_main": -2.5039429974057086
+  },
+  "english": {
+    "rows": 50000,
+    "features": 68,
+    "slope_pos_other_without_failure": 1.562589733718683,
+    "slope_pos_other_with_failure": 1.7719952569882533,
+    "interaction_pos_other": 0.2094055232695705,
+    "interaction_neg_other": 1.1429164777313425,
+    "mb_fail_main": -1.4988596521560353
+  },
+  "schinese": {
+    "rows": 50000,
+    "features": 64,
+    "slope_pos_other_without_failure": 1.7293994479731725,
+    "slope_pos_other_with_failure": 2.1766187501945646,
+    "interaction_pos_other": 0.4472193022213924,
+    "interaction_neg_other": 1.3652650034880336,
+    "mb_fail_main": -3.065640098018439
+  }
+}

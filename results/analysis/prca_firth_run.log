@@ -1,0 +1,64 @@
+Dropped thin dummies (<30 hits): {'A02:NEU': 24, 'A05:NEU': 19, 'A06:NEU': 10, 'A07:NEU': 22, 'A09:NEU': 23, 'A10:NEU': 9, 'A13:POS': 5, 'A13:NEG': 18, 'A13:NEU': 1, 'A14:NEG': 22, 'A14:NEU': 1}
+Dropped constant controls: ['written_during_early_access']
+Rows: 29,999 | games: 10 | quarters: 4 | recommend rate: 0.9547
+Estimator: firth | game FE: False | features: 46
+  bootstrap 50/500
+  bootstrap 100/500
+  bootstrap 150/500
+  bootstrap 200/500
+  bootstrap 250/500
+  bootstrap 300/500
+  bootstrap 350/500
+  bootstrap 400/500
+  bootstrap 450/500
+  bootstrap 500/500
+
+=== PRCA (sorted by IA) ===
+attribute  penalty  reward     ia  ia_lo  ia_hi         type_primary  stability
+      A07    1.020   0.014  0.973 -0.189  0.953          indifferent      0.944
+      A11    1.734   0.428  0.604 -0.310  0.983              must_be      0.736
+      A05    1.320   0.541  0.419 -0.339  0.870          indifferent      0.510
+      A08    2.881   1.389  0.349 -0.258  0.640          performance      0.662
+      A04    1.403   0.918  0.209 -0.451  0.823              must_be      0.486
+      A06    2.847   1.962  0.184 -0.001  0.554          performance      0.948
+      A09    2.015   1.574  0.123 -0.721  0.437          performance      0.688
+      A01    1.423   1.543 -0.041 -0.428  0.191          performance      0.534
+      A12    0.974   1.320 -0.151 -0.882  0.592          indifferent      0.418
+      A10    1.058   1.461 -0.160 -0.389  0.344           attractive      0.536
+      A02    0.641   1.646 -0.439 -0.926 -0.094           attractive      0.820
+      A03    0.707   2.196 -0.513 -0.849  0.253           attractive      0.748
+      A13      NaN     NaN    NaN    NaN    NaN insufficient_support      1.000
+      A14      NaN   0.239    NaN    NaN    NaN insufficient_support      1.000
+
+{
+  "rows": 29999,
+  "games": 10,
+  "quarters": 4,
+  "recommend_rate": 0.9546651555051835,
+  "no_label_reviews": 21150,
+  "features": 46,
+  "dropped_thin_dummies": {
+    "A02:NEU": 24,
+    "A05:NEU": 19,
+    "A06:NEU": 10,
+    "A07:NEU": 22,
+    "A09:NEU": 23,
+    "A10:NEU": 9,
+    "A13:POS": 5,
+    "A13:NEG": 18,
+    "A13:NEU": 1,
+    "A14:NEG": 22,
+    "A14:NEU": 1
+  },
+  "dropped_constant_controls": [
+    "written_during_early_access"
+  ],
+  "estimated_dummies": 31,
+  "bootstrap_replicates": 500,
+  "median_penalty": 1.361369928103398,
+  "median_reward": 1.3892037418740537,
+  "seed": 20261217,
+  "estimator": "firth",
+  "max_abs_coef": 84.37495839820761,
+  "clusters_with_extreme": 0
+}

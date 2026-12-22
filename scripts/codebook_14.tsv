@@ -1,0 +1,15 @@
+code	attribute	scope
+A01	Gameplay mechanics	Combat, building, AI and system behavior, and interactions among mechanics
+A02	Content, exploration, and levels	Playable content, maps, levels, exploration, and discoveries
+A03	Narrative and characters	Plot, dialogue, characterization, and narrative choices
+A04	Difficulty and progression	Challenge, progression pace, grinding, and balance
+A05	Visuals and audio	Graphics, art direction, music, and sound effects
+A06	Technical defects and stability	Crashes, malfunctions, broken functions, and save corruption
+A07	Interface and onboarding	Interface readability, controls, tutorials, navigation, and explanations of rules
+A08	Multiplayer and networking	Cooperative play, online connectivity, servers, and matchmaking
+A09	Price and value	Price, value for money, and monetization
+A10	Performance and optimization	Frame rate, stuttering, loading time, and resource use
+A11	Platform and device support	Operating systems, devices, cross-platform saves, and controller compatibility
+A12	Mod and Workshop support	Mod installation, loading, and community creation tools
+A13	Privacy, accounts, and policy	Privacy, data collection, licensing, and account policies
+A14	Community behavior and governance	Harassment, reporting, bans, and moderation

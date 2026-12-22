@@ -1,0 +1,60 @@
+{
+  "rows": 100000,
+  "no_label_rate": {
+    "english": 0.674,
+    "all": 0.7172,
+    "schinese": 0.7605
+  },
+  "validate_no_label_rate": {
+    "english": 0.6847,
+    "all": 0.7254,
+    "schinese": 0.766
+  },
+  "labels_per_review": {
+    "schinese": 0.466,
+    "english": 0.711
+  },
+  "games": 21,
+  "length": {
+    "english/30-99": {
+      "reviews": 14064,
+      "no_label_rate": 0.7,
+      "labels_per_review": 0.396
+    },
+    "english/10-29": {
+      "reviews": 12261,
+      "no_label_rate": 0.915,
+      "labels_per_review": 0.09
+    },
+    "schinese/10-29": {
+      "reviews": 14173,
+      "no_label_rate": 0.7383,
+      "labels_per_review": 0.329
+    },
+    "schinese/<10": {
+      "reviews": 25661,
+      "no_label_rate": 0.9474,
+      "labels_per_review": 0.055
+    },
+    "schinese/30-99": {
+      "reviews": 6623,
+      "no_label_rate": 0.3808,
+      "labels_per_review": 1.105
+    },
+    "english/100+": {
+      "reviews": 14219,
+      "no_label_rate": 0.2291,
+      "labels_per_review": 2.026
+    },
+    "english/<10": {
+      "reviews": 9456,
+      "no_label_rate": 0.9919,
+      "labels_per_review": 0.008
+    },
+    "schinese/100+": {
+      "reviews": 3543,
+      "no_label_rate": 0.2049,
+      "labels_per_review": 2.797
+    }
+  }
+}

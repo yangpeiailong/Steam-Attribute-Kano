@@ -1,0 +1,757 @@
+DoH api.steampowered.com -> 184.26.43.33, 184.26.43.32, 184.26.43.32, 184.26.43.13, 184.26.43.33
+using 23.210.26.45
+11 games x 14 quarters x schinese | cap=full
+292030 | TimeoutError; rotating
+  23.210.26.45 dropped; cooling 600s
+DoH api.steampowered.com -> 184.26.43.32, 184.26.43.33, 184.26.43.32, 184.26.43.33
+using 23.210.26.19
+292030 | URLError; rotating
+  23.210.26.19 dropped; cooling 600s
+DoH api.steampowered.com -> 184.26.43.32, 184.26.43.33, 184.26.43.33, 184.26.43.32
+using 23.210.26.10
+another collector holds .lock_zh_b (pid 12176)
+292030 | URLError; rotating
+  23.210.26.10 dropped; cooling 600s
+DoH api.steampowered.com -> 184.26.43.32, 184.26.43.33, 184.26.43.32, 184.26.43.33, 184.26.43.13
+using 23.210.26.145
+292030 | URLError; rotating
+  23.210.26.145 dropped; cooling 600s
+DoH api.steampowered.com -> 184.26.43.13, 184.26.43.33, 184.26.43.33, 184.26.43.13
+using 184.26.43.13
+292030 | 2023Q3 | complete 3,998/3,998
+another collector holds .lock_zh_b (pid 12176)
+292030 | TimeoutError; rotating
+  184.26.43.13 dropped; cooling 600s
+DoH api.steampowered.com -> 184.26.43.32, 184.26.43.33, 184.26.43.33, 184.26.43.32
+using 23.210.26.29
+292030 | TimeoutError; rotating
+  23.210.26.29 dropped; cooling 600s
+DoH api.steampowered.com -> 184.26.43.32, 184.26.43.33, 184.26.43.13, 184.26.43.33
+using 23.210.26.45
+292030 | TimeoutError; rotating
+  23.210.26.45 dropped; cooling 600s
+DoH api.steampowered.com -> 184.26.43.32, 184.26.43.33, 184.26.43.33, 184.26.43.13
+using 23.210.26.15
+292030 | URLError; rotating
+  23.210.26.15 dropped; cooling 600s
+another collector holds .lock_zh_b (pid 12176)
+DoH api.steampowered.com -> 184.26.43.32, 184.26.43.33, 184.26.43.32, 184.26.43.33
+using 23.210.26.143
+292030 | TimeoutError; rotating
+  23.210.26.143 dropped; cooling 600s
+DoH api.steampowered.com -> 184.26.43.32, 184.26.43.33, 184.26.43.33, 184.26.43.32
+using 184.26.43.32
+292030 | 2023Q4 | 4,999/5,488 | 32,784/h
+292030 | 2023Q4 | complete 5,487/5,488
+292030 | 2024Q1 | complete 3,846/3,846
+another collector holds .lock_zh_b (pid 12176)
+292030 | 2024Q2 | complete 3,785/3,786
+292030 | URLError; rotating
+  184.26.43.32 dropped; cooling 600s
+DoH api.steampowered.com -> 184.26.43.32, 184.26.43.33, 184.26.43.33, 184.26.43.32
+using 23.210.26.45
+292030 | URLError; rotating
+  23.210.26.45 dropped; cooling 600s
+DoH api.steampowered.com -> 184.26.43.33, 184.26.43.32, 184.26.43.33, 184.26.43.32
+another collector holds .lock_zh_b (pid 12176)
+using 184.26.43.13
+292030 | URLError; rotating
+  184.26.43.13 dropped; cooling 600s
+DoH api.steampowered.com -> 184.26.43.32, 184.26.43.33, 184.26.43.32, 184.26.43.33
+using 23.210.26.143
+292030 | 2024Q3 | 5,000/6,393 | 49,371/h
+292030 | 2024Q3 | complete 6,393/6,393
+292030 | TimeoutError; rotating
+  23.210.26.143 dropped; cooling 600s
+another collector holds .lock_zh_b (pid 12176)
+DoH api.steampowered.com -> 184.26.43.32, 184.26.43.33, 184.26.43.32, 184.26.43.33
+using 184.26.43.33
+292030 | URLError; rotating
+  184.26.43.33 dropped; cooling 600s
+DoH api.steampowered.com -> 184.26.43.32, 184.26.43.33, 184.26.43.32, 184.26.43.33
+using 23.210.26.15
+292030 | URLError; rotating
+  23.210.26.15 dropped; cooling 600s
+DoH api.steampowered.com -> 184.26.43.33, 184.26.43.32, 184.26.43.13, 184.26.43.32, 184.26.43.33
+using 23.210.26.29
+292030 | TimeoutError; rotating
+  23.210.26.29 dropped; cooling 600s
+DoH api.steampowered.com -> 184.26.43.33, 184.26.43.32, 184.26.43.32, 184.26.43.33
+using 23.210.26.145
+292030 | URLError; rotating
+  23.210.26.145 dropped; cooling 600s
+DoH api.steampowered.com -> 184.26.43.32, 184.26.43.33, 184.26.43.32, 184.26.43.33
+using 23.210.26.154
+another collector holds .lock_zh_b (pid 12176)
+292030 | TimeoutError; rotating
+  23.210.26.154 dropped; cooling 600s
+DoH api.steampowered.com -> 184.26.43.38, 184.26.43.33, 184.26.43.32, 184.26.43.33, 184.26.43.13
+using 184.26.43.38
+292030 | 2024Q4 | complete 4,023/4,023
+292030 | 2025Q1 | complete 3,086/3,087
+292030 | 2025Q2 | complete 2,960/2,960
+another collector holds .lock_zh_b (pid 12176)
+292030 | 2025Q3 | complete 2,789/2,790
+292030 | TimeoutError; rotating
+  184.26.43.38 dropped; cooling 600s
+DoH api.steampowered.com -> 184.26.43.32, 184.26.43.33, 184.26.43.13, 184.26.43.33, 184.26.43.32
+using 23.210.26.15
+292030 | URLError; rotating
+  23.210.26.15 dropped; cooling 600s
+DoH api.steampowered.com -> 184.26.43.32, 184.26.43.33, 184.26.43.32, 184.26.43.33
+using 23.210.26.10
+292030 | TimeoutError; rotating
+  23.210.26.10 dropped; cooling 600s
+another collector holds .lock_zh_b (pid 12176)
+DoH api.steampowered.com -> 184.26.43.32, 184.26.43.33, 184.26.43.32, 184.26.43.33
+no candidate answered (round 1/4); waiting 45s
+DoH api.steampowered.com -> 184.26.43.32, 184.26.43.33, 184.26.43.32, 184.26.43.33
+using 23.210.26.154
+292030 | URLError; rotating
+  23.210.26.154 dropped; cooling 600s
+DoH api.steampowered.com -> 184.26.43.32, 184.26.43.33, 184.26.43.33, 184.26.43.32
+another collector holds .lock_zh_b (pid 12176)
+no candidate answered (round 1/4); waiting 45s
+DoH api.steampowered.com -> 184.26.43.33, 184.26.43.32, 184.26.43.214, 184.26.43.202
+using 23.210.26.19
+292030 | URLError; rotating
+  23.210.26.19 dropped; cooling 600s
+DoH api.steampowered.com -> 184.26.43.32, 184.26.43.33, 184.26.43.33, 184.26.43.32
+using 184.26.43.32
+292030 | URLError; rotating
+  184.26.43.32 dropped; cooling 600s
+another collector holds .lock_zh_b (pid 12176)
+DoH api.steampowered.com -> 184.26.43.32, 184.26.43.33, 184.26.43.33, 184.26.43.32
+using 23.210.26.10
+292030 | URLError; rotating
+  23.210.26.10 dropped; cooling 600s
+DoH api.steampowered.com -> 184.26.43.13, 184.26.43.33, 184.26.43.33, 184.26.43.13, 184.26.43.32
+using 23.210.26.15
+292030 | 2025Q4 | complete 2,510/2,510
+292030 | 2026Q1 | complete 2,001/2,001
+292030 | 2026Q2 | complete 2,014/2,014
+another collector holds .lock_zh_b (pid 12176)
+292030 | URLError; rotating
+  23.210.26.15 dropped; cooling 600s
+DoH api.steampowered.com -> 184.26.43.32, 184.26.43.33, 184.26.43.32, 184.26.43.33
+using 23.210.26.154
+292030 | URLError; rotating
+  23.210.26.154 dropped; cooling 600s
+DoH api.steampowered.com -> 184.26.43.33, 184.26.43.32, 184.26.43.32, 184.26.43.33
+using 23.210.26.143
+292030 | URLError; rotating
+  23.210.26.143 dropped; cooling 600s
+DoH api.steampowered.com -> 184.26.43.32, 184.26.43.33, 184.26.43.32, 184.26.43.33
+using 23.210.26.29
+292030 | URLError; rotating
+  23.210.26.29 dropped; cooling 600s
+another collector holds .lock_zh_b (pid 12176)
+DoH api.steampowered.com -> 23.62.20.95, 23.62.20.105, 23.62.20.75, 23.62.20.115, 23.62.20.105, 23.62.20.107, 23.62.20.75
+using 23.62.20.95
+292030 | URLError; rotating
+  23.62.20.95 dropped; cooling 600s
+DoH api.steampowered.com -> 184.26.43.33, 184.26.43.32, 184.26.43.32, 184.26.43.33
+using 184.26.43.32
+292030 | 2026Q3 | complete 3,635/3,636
+292030 | TimeoutError; rotating
+  184.26.43.32 dropped; cooling 600s
+DoH api.steampowered.com -> 23.62.20.105, 23.62.20.75, 23.62.20.115, 23.62.20.107, 23.62.20.114, 23.200.55.26, 23.200.55.12, 23.200.55.18, 23.200.55.10, 23.200.55.21, 23.200.55.9, 23.200.55.11, 23.200.55.24
+another collector holds .lock_zh_b (pid 12176)
+using 23.200.55.26
+292030 | URLError; rotating
+  23.200.55.26 dropped; cooling 600s
+DoH api.steampowered.com -> 23.200.55.46, 23.200.55.9, 23.200.55.50, 23.200.55.47, 23.200.55.10, 23.200.55.16, 23.200.55.15, 23.200.55.12, 23.200.55.46, 23.200.55.37, 23.200.55.42, 23.200.55.40, 23.200.55.47, 23.200.55.45, 23.200.55.38, 23.200.55.26
+using 23.200.55.46
+292030 | TimeoutError; rotating
+  23.200.55.46 dropped; cooling 600s
+DoH api.steampowered.com -> 23.200.55.57, 23.200.55.53, 23.200.55.20, 23.200.55.8, 23.200.55.7, 23.200.55.10, 23.200.55.16, 23.200.55.56, 23.200.55.54, 23.200.55.11, 23.200.55.57, 23.200.55.53, 23.200.55.15, 23.200.55.19, 23.200.55.8, 23.200.55.20
+using 23.200.55.57
+292030 | 2026Q4 | 4,970/4,972 | 50,731/h
+292030 | 2026Q4 | complete 4,970/4,972
+1771300 | 2023Q3 | complete 0/0
+1771300 | 2023Q4 | complete 0/0
+1771300 | 2024Q1 | complete 0/0
+1771300 | 2024Q2 | complete 0/0
+1771300 | 2024Q3 | complete 0/0
+1771300 | 2024Q4 | complete 0/0
+another collector holds .lock_zh_b (pid 12176)
+1771300 | TimeoutError; rotating
+  23.200.55.57 dropped; cooling 600s
+DoH api.steampowered.com -> 23.62.20.105, 23.62.20.107, 23.62.20.115, 23.62.20.95, 23.62.20.75, 23.62.20.105, 23.62.20.114, 23.62.20.115, 23.62.20.107, 23.62.20.75
+using 23.210.26.29
+1771300 | TimeoutError; rotating
+  23.210.26.29 dropped; cooling 600s
+DoH api.steampowered.com -> 23.62.20.95, 23.62.20.114, 23.62.20.107, 23.62.20.105, 23.62.20.115, 23.62.20.103, 23.62.20.90, 23.62.20.112, 23.62.20.105, 23.62.20.75
+using 23.62.20.115
+1771300 | URLError; rotating
+  23.62.20.115 dropped; cooling 600s
+DoH api.steampowered.com -> 184.26.43.33, 184.26.43.32, 184.26.43.33, 184.26.43.32
+using 23.210.26.143
+1771300 | URLError; rotating
+  23.210.26.143 dropped; cooling 600s
+another collector holds .lock_zh_b (pid 12176)
+DoH api.steampowered.com -> 23.62.20.95, 23.62.20.76, 23.62.20.75, 23.62.20.115, 23.62.20.114, 23.62.20.95, 23.62.20.105
+using 23.62.20.114
+1771300 | URLError; rotating
+  23.62.20.114 dropped; cooling 600s
+DoH api.steampowered.com -> 23.62.20.76, 23.62.20.95, 23.62.20.118, 23.62.20.105, 23.62.20.107, 23.62.20.115, 23.62.20.75, 23.62.20.75, 23.62.20.107, 23.62.20.95, 23.62.20.105
+using 23.210.26.15
+1771300 | URLError; rotating
+  23.210.26.15 dropped; cooling 600s
+DoH api.steampowered.com -> 184.26.43.33, 184.26.43.32, 23.62.20.95, 23.62.20.107, 23.62.20.105, 23.62.20.75
+using 23.62.20.107
+1771300 | URLError; rotating
+  23.62.20.107 dropped; cooling 600s
+another collector holds .lock_zh_b (pid 12176)
+DoH api.steampowered.com -> 23.62.20.105, 23.62.20.95, 23.62.20.75, 23.62.20.75, 23.62.20.105
+using 23.62.20.95
+1771300 | 2025Q1 | 5,000/15,168 | 23,231/h
+1771300 | URLError; rotating
+  23.62.20.95 dropped; cooling 600s
+DoH api.steampowered.com -> 23.62.20.95, 23.62.20.75, 23.62.20.107, 23.62.20.105, 23.62.20.114, 23.62.20.75, 23.62.20.105, 23.62.20.95, 23.62.20.115
+using 23.62.20.105
+1771300 | URLError; rotating
+  23.62.20.105 dropped; cooling 600s
+DoH api.steampowered.com -> 23.62.20.107, 23.62.20.105, 23.62.20.95, 184.26.43.33, 184.26.43.32
+using 184.26.43.33
+1771300 | URLError; rotating
+  184.26.43.33 dropped; cooling 600s
+DoH api.steampowered.com -> 184.26.43.33, 184.26.43.32, 23.62.20.105, 23.62.20.107, 23.62.20.114, 23.62.20.115, 23.62.20.75, 23.62.20.95
+using 184.26.43.32
+another collector holds .lock_zh_b (pid 12176)
+1771300 | URLError; rotating
+  184.26.43.32 dropped; cooling 600s
+DoH api.steampowered.com -> 23.62.20.95, 23.62.20.107, 23.62.20.76, 23.62.20.95, 23.62.20.75, 23.62.20.115, 23.62.20.107, 23.62.20.105
+using 23.62.20.76
+1771300 | 2025Q1 | 9,999/15,168 | 30,010/h
+another collector holds .lock_zh_b (pid 12176)
+1771300 | 2025Q1 | 14,997/15,168 | 40,288/h
+1771300 | 2025Q1 | complete 15,165/15,168
+1771300 | TimeoutError; rotating
+  23.62.20.76 dropped; cooling 600s
+DoH api.steampowered.com -> 23.62.20.107, 23.62.20.95, 23.62.20.95, 23.62.20.107
+using 23.62.20.107
+1771300 | URLError; rotating
+  23.62.20.107 dropped; cooling 600s
+DoH api.steampowered.com -> 23.62.20.95, 23.62.20.107, 23.62.20.107, 23.62.20.95, 23.62.20.105
+using 23.210.26.29
+1771300 | TimeoutError; rotating
+  23.210.26.29 dropped; cooling 600s
+another collector holds .lock_zh_b (pid 12176)
+DoH api.steampowered.com -> 23.62.20.107, 23.62.20.95, 23.62.20.95, 23.62.20.105
+using 23.210.26.154
+1771300 | TimeoutError; rotating
+  23.210.26.154 dropped; cooling 600s
+DoH api.steampowered.com -> 23.62.20.115, 23.62.20.107, 23.62.20.75, 23.62.20.95, 23.62.20.105, 23.62.20.76, 23.62.20.95
+using 23.62.20.95
+1771300 | TimeoutError; rotating
+  23.62.20.95 dropped; cooling 600s
+DoH api.steampowered.com -> 23.62.20.75, 23.62.20.115, 23.62.20.107, 23.62.20.105, 23.62.20.75, 23.62.20.76, 23.62.20.114, 23.62.20.115, 23.62.20.100, 23.62.20.95
+no candidate answered (round 1/4); waiting 45s
+another collector holds .lock_zh_b (pid 12176)
+DoH api.steampowered.com -> 23.62.20.100, 23.62.20.76, 23.62.20.112, 23.62.20.114, 184.26.43.214, 184.26.43.202
+using 184.26.43.32
+1771300 | TimeoutError; rotating
+  184.26.43.32 dropped; cooling 600s
+DoH api.steampowered.com -> 184.26.43.32, 184.26.43.33, 184.26.43.33, 184.26.43.32
+using 23.62.20.107
+1771300 | TimeoutError; rotating
+  23.62.20.107 dropped; cooling 600s
+DoH api.steampowered.com -> 184.26.43.33, 184.26.43.32, 184.26.43.33, 184.26.43.32
+using 23.62.20.105
+another collector holds .lock_zh_b (pid 12176)
+1771300 | 2025Q2 | complete 3,135/3,136
+1771300 | 2025Q3 | complete 2,999/2,999
+1771300 | 2025Q4 | 5,000/10,032 | 128,887/h
+another collector holds .lock_zh_b (pid 12176)
+1771300 | 2025Q4 | 10,000/10,032 | 129,119/h
+1771300 | 2025Q4 | complete 10,032/10,032
+1771300 | TimeoutError; rotating
+  23.62.20.105 dropped; cooling 600s
+DoH api.steampowered.com -> 23.62.20.95, 23.62.20.75, 23.62.20.107, 23.62.20.105, 23.62.20.105, 23.62.20.115, 23.62.20.95
+using 23.62.20.115
+1771300 | TimeoutError; rotating
+  23.62.20.115 dropped; cooling 600s
+another collector holds .lock_zh_b (pid 12176)
+DoH api.steampowered.com -> 23.200.55.56, 23.200.55.36, 23.200.55.32, 23.200.55.33, 23.200.55.15, 23.200.55.47, 23.200.55.52, 23.200.55.16, 23.200.55.47, 23.200.55.45, 23.200.55.9, 23.200.55.35, 23.200.55.55
+using 23.200.55.36
+1771300 | TimeoutError; rotating
+  23.200.55.36 dropped; cooling 600s
+DoH api.steampowered.com -> 23.200.55.36, 23.200.55.47, 23.200.55.33, 23.200.55.23, 23.200.55.56, 23.200.55.32, 23.200.55.15, 23.200.55.12, 23.200.55.15, 23.200.55.33, 23.200.55.32, 23.200.55.56, 23.200.55.36, 23.200.55.47
+using 23.200.55.47
+1771300 | 2026Q1 | complete 4,427/4,427
+1771300 | 2026Q2 | complete 2,515/2,516
+1771300 | TimeoutError; rotating
+  23.200.55.47 dropped; cooling 600s
+another collector holds .lock_zh_b (pid 12176)
+DoH api.steampowered.com -> 23.200.55.15, 23.200.55.36, 23.200.55.56, 23.200.55.32, 23.200.55.47, 23.200.55.36, 23.200.55.47, 23.200.55.15, 23.200.55.56
+using 23.200.55.56
+1771300 | TimeoutError; rotating
+  23.200.55.56 dropped; cooling 600s
+DoH api.steampowered.com -> 23.200.55.33, 23.200.55.47, 23.200.55.36, 23.200.55.56, 23.200.55.15, 23.200.55.56, 23.200.55.36, 23.200.55.47, 23.200.55.15
+using 23.62.20.95
+1771300 | URLError; rotating
+  23.62.20.95 dropped; cooling 600s
+DoH api.steampowered.com -> 23.200.55.36, 23.200.55.15, 23.200.55.47, 23.200.55.15, 23.200.55.36, 23.200.55.47
+using 23.200.55.15
+1771300 | URLError; rotating
+  23.200.55.15 dropped; cooling 600s
+another collector holds .lock_zh_b (pid 12176)
+DoH api.steampowered.com -> 23.200.55.15, 23.200.55.36, 23.200.55.47, 23.200.55.56, 23.200.55.36, 23.200.55.47, 23.200.55.15
+using 23.62.20.115
+1771300 | 2026Q3 | complete 2,993/2,993
+1771300 | URLError; rotating
+  23.62.20.115 dropped; cooling 600s
+DoH api.steampowered.com -> 23.200.55.28, 23.200.55.32, 23.200.55.33, 23.200.55.12, 23.200.55.55, 23.200.55.23, 23.200.55.47, 23.200.55.56, 23.200.55.46, 23.200.55.47, 23.200.55.37, 23.200.55.15, 23.200.55.9, 23.200.55.32
+using 23.200.55.28
+1771300 | TimeoutError; rotating
+  23.200.55.28 dropped; cooling 600s
+DoH api.steampowered.com -> 23.200.55.47, 23.200.55.56, 23.200.55.15, 23.200.55.36, 23.200.55.36, 23.200.55.47, 23.200.55.56, 23.200.55.15, 23.200.55.32
+using 23.200.55.32
+1771300 | URLError; rotating
+  23.200.55.32 dropped; cooling 600s
+DoH api.steampowered.com -> 23.200.55.32, 23.200.55.47, 23.200.55.12, 23.200.55.33, 23.200.55.36, 23.200.55.15, 23.200.55.56, 23.200.55.15, 23.200.55.28, 23.200.55.56, 23.200.55.37, 23.200.55.33, 23.200.55.32
+using 23.200.55.12
+another collector holds .lock_zh_b (pid 12176)
+1771300 | TimeoutError; rotating
+  23.200.55.12 dropped; cooling 600s
+DoH api.steampowered.com -> 23.200.55.33, 23.200.55.15, 23.200.55.36, 23.200.55.32, 23.200.55.47, 23.200.55.56, 23.200.55.32, 23.200.55.47, 23.200.55.33, 23.200.55.15, 23.200.55.36
+using 23.210.26.15
+1771300 | 2026Q4 | complete 2,833/2,833
+814380 | TimeoutError; rotating
+  23.210.26.15 dropped; cooling 600s
+DoH api.steampowered.com -> 23.200.55.15, 23.200.55.47, 23.200.55.36, 23.200.55.15, 23.200.55.47, 23.200.55.33, 23.200.55.32, 23.200.55.56, 23.200.55.36
+using 23.200.55.15
+another collector holds .lock_zh_b (pid 12176)
+814380 | 2023Q3 | 4,968/5,397 | 101,202/h
+814380 | 2023Q3 | complete 5,365/5,397
+814380 | 2023Q4 | 4,999/5,544 | 163,470/h
+814380 | 2023Q4 | complete 5,543/5,544
+814380 | 2024Q1 | 5,000/5,403 | 164,619/h
+814380 | 2024Q1 | complete 5,403/5,403
+another collector holds .lock_zh_b (pid 12176)
+814380 | TimeoutError; rotating
+  23.200.55.15 dropped; cooling 600s
+DoH api.steampowered.com -> 23.200.55.15, 23.200.55.47, 23.200.55.36, 23.200.55.56, 23.200.55.15, 23.200.55.36, 23.200.55.47
+using 23.200.55.36
+814380 | URLError; rotating
+  23.200.55.36 dropped; cooling 600s
+DoH api.steampowered.com -> 23.200.55.37, 23.200.55.15, 23.200.55.47, 23.200.55.12, 23.200.55.15, 23.200.55.47, 23.200.55.56
+using 23.200.55.28
+814380 | 2024Q2 | 4,950/4,950 | 61,829/h
+814380 | 2024Q2 | complete 4,950/4,950
+another collector holds .lock_zh_b (pid 12176)
+814380 | 2024Q3 | 5,000/6,869 | 165,426/h
+814380 | 2024Q3 | complete 6,869/6,869
+814380 | 2024Q4 | complete 4,600/4,601
+814380 | 2025Q1 | complete 3,606/3,607
+another collector holds .lock_zh_b (pid 12176)
+814380 | 2025Q2 | complete 3,162/3,162
+814380 | 2025Q3 | complete 4,186/4,186
+814380 | 2025Q4 | complete 2,850/2,851
+814380 | 2026Q1 | complete 2,081/2,081
+another collector holds .lock_zh_b (pid 12176)
+814380 | 2026Q2 | complete 1,923/1,923
+814380 | URLError; rotating
+  23.200.55.28 dropped; cooling 600s
+DoH api.steampowered.com -> 23.200.55.15, 23.200.55.36, 23.200.55.47, 23.200.55.47, 23.200.55.15, 23.200.55.36
+using 23.200.55.15
+814380 | TimeoutError; rotating
+  23.200.55.15 dropped; cooling 600s
+DoH api.steampowered.com -> 23.200.55.47, 23.200.55.15, 23.200.55.36, 23.200.55.15, 23.200.55.36
+using 23.62.20.115
+814380 | TimeoutError; rotating
+  23.62.20.115 dropped; cooling 600s
+another collector holds .lock_zh_b (pid 12176)
+DoH api.steampowered.com -> 23.200.55.15, 23.200.55.36, 23.200.55.36, 23.200.55.15
+using 23.210.26.29
+814380 | URLError; rotating
+  23.210.26.29 dropped; cooling 600s
+DoH api.steampowered.com -> 23.200.55.15, 23.200.55.47, 23.200.55.36, 23.200.55.15, 23.200.55.47, 23.200.55.36
+using 23.200.55.47
+814380 | 2026Q3 | complete 2,674/2,674
+814380 | 2026Q4 | complete 3,470/3,470
+990080 | 2023Q3 | complete 1,412/1,412
+another collector holds .lock_zh_b (pid 12176)
+990080 | 2023Q4 | complete 2,090/2,090
+990080 | 2024Q1 | complete 1,391/1,391
+990080 | 2024Q2 | complete 1,606/1,606
+990080 | 2024Q3 | complete 2,101/2,101
+990080 | 2024Q4 | complete 2,031/2,031
+990080 | 2025Q1 | complete 1,725/1,725
+990080 | 2025Q2 | complete 1,141/1,141
+990080 | 2025Q3 | complete 1,455/1,455
+another collector holds .lock_zh_b (pid 12176)
+990080 | 2025Q4 | complete 2,963/2,963
+990080 | 2026Q1 | complete 1,160/1,160
+990080 | 2026Q2 | complete 619/619
+990080 | 2026Q3 | complete 989/989
+990080 | 2026Q4 | complete 1,501/1,501
+275850 | 2023Q3 | complete 2,497/2,497
+275850 | 2023Q4 | complete 2,930/2,930
+275850 | 2024Q1 | complete 1,307/1,307
+another collector holds .lock_zh_b (pid 12176)
+275850 | 2024Q2 | complete 1,535/1,535
+275850 | 2024Q3 | complete 3,391/3,391
+275850 | 2024Q4 | complete 4,574/4,574
+275850 | 2025Q1 | complete 1,745/1,745
+275850 | 2025Q2 | complete 1,116/1,116
+another collector holds .lock_zh_b (pid 12176)
+275850 | 2025Q3 | complete 2,748/2,748
+275850 | 2025Q4 | complete 3,610/3,610
+275850 | 2026Q1 | complete 818/818
+275850 | 2026Q2 | complete 954/954
+275850 | 2026Q3 | complete 1,440/1,440
+275850 | URLError; rotating
+  23.200.55.47 dropped; cooling 600s
+DoH api.steampowered.com -> 23.200.55.32, 23.200.55.20, 23.200.55.35, 23.200.55.42, 23.200.55.29, 23.200.55.10, 23.200.55.33, 23.200.55.16, 23.200.55.32, 23.200.55.48, 23.200.55.15, 23.200.55.33, 23.200.55.12, 23.200.55.10, 23.200.55.9, 23.200.55.56
+using 23.200.55.32
+275850 | TimeoutError; rotating
+  23.200.55.32 dropped; cooling 600s
+another collector holds .lock_zh_b (pid 12176)
+DoH api.steampowered.com -> 23.200.55.9, 23.200.55.37, 23.200.55.10, 23.200.55.12, 23.200.55.47, 23.200.55.56, 23.200.55.32, 23.200.55.15, 23.200.55.12, 23.200.55.15, 23.200.55.32, 23.200.55.33, 23.200.55.46, 23.200.55.47, 23.200.55.9, 23.200.55.10
+using 23.200.55.15
+275850 | 2026Q4 | complete 1,898/1,898
+289070 | 2023Q3 | 5,000/5,804 | 168,100/h
+289070 | 2023Q3 | complete 5,804/5,804
+another collector holds .lock_zh_b (pid 12176)
+289070 | 2023Q4 | 5,000/5,508 | 164,792/h
+289070 | 2023Q4 | complete 5,508/5,508
+289070 | TimeoutError; rotating
+  23.200.55.15 dropped; cooling 600s
+DoH api.steampowered.com -> 23.200.55.50, 23.200.55.56, 23.200.55.15, 23.200.55.57, 23.200.55.16, 23.200.55.17, 23.200.55.44, 23.200.55.37, 23.200.55.10, 23.200.55.11, 23.200.55.16, 23.200.55.19, 23.200.55.29, 23.200.55.34, 23.200.55.7, 23.200.55.8
+using 23.200.55.57
+289070 | TimeoutError; rotating
+  23.200.55.57 dropped; cooling 600s
+DoH api.steampowered.com -> 23.200.55.26, 23.200.55.43, 23.200.55.57, 23.200.55.37, 23.200.55.18, 23.200.55.16, 23.200.55.10, 23.200.55.35, 23.200.55.38, 23.200.55.27, 23.200.55.56, 23.200.55.29, 23.200.55.15, 23.200.55.16, 23.200.55.7, 23.200.55.32
+another collector holds .lock_zh_b (pid 12176)
+using 23.200.55.37
+289070 | URLError; rotating
+  23.200.55.37 dropped; cooling 600s
+DoH api.steampowered.com -> 23.200.55.26, 23.200.55.16, 23.200.55.52, 23.200.55.57, 23.200.55.56, 23.200.55.12, 23.200.55.19, 23.200.55.50, 23.200.55.8, 23.200.55.27, 23.200.55.22, 23.200.55.24, 23.200.55.16, 23.200.55.12, 23.200.55.20, 23.200.55.26
+using 23.200.55.26
+289070 | 2024Q1 | complete 4,888/4,888
+289070 | URLError; rotating
+  23.200.55.26 dropped; cooling 600s
+DoH api.steampowered.com -> 23.200.55.42, 23.200.55.18, 23.200.55.19, 23.200.55.22, 23.200.55.20, 23.200.55.33, 23.200.55.44, 23.200.55.29, 23.200.55.37, 23.200.55.9, 23.200.55.15, 23.200.55.45, 23.200.55.33, 23.200.55.57, 23.200.55.14, 23.200.55.32
+using 23.200.55.42
+another collector holds .lock_zh_b (pid 12176)
+289070 | TimeoutError; rotating
+  23.200.55.42 dropped; cooling 600s
+DoH api.steampowered.com -> 23.200.55.16, 23.200.55.56, 23.200.55.18, 23.200.55.57, 23.200.55.10, 23.200.55.45, 23.200.55.33, 23.200.55.52, 23.200.55.44, 23.200.55.32, 23.200.55.8, 23.200.55.45, 23.200.55.57, 23.200.55.56, 23.200.55.7, 23.200.55.52
+using 23.200.55.16
+289070 | TimeoutError; rotating
+  23.200.55.16 dropped; cooling 600s
+DoH api.steampowered.com -> 23.200.55.56, 23.200.55.20, 23.200.55.35, 23.200.55.19, 23.200.55.10, 23.200.55.37, 23.200.55.16, 23.200.55.46, 23.200.55.50, 23.200.55.32, 23.200.55.43, 23.200.55.26, 23.200.55.20, 23.200.55.18, 23.200.55.33, 23.200.55.27
+using 23.200.55.35
+289070 | URLError; rotating
+  23.200.55.35 dropped; cooling 600s
+DoH api.steampowered.com -> 23.200.55.20, 23.200.55.9, 23.200.55.50, 23.200.55.26, 23.200.55.16, 23.200.55.56, 23.200.55.18, 23.200.55.15, 23.200.55.26, 23.200.55.27, 23.200.55.32, 23.200.55.33, 23.200.55.34, 23.200.55.35, 23.200.55.19, 23.200.55.20
+using 23.200.55.9
+289070 | TimeoutError; rotating
+  23.200.55.9 dropped; cooling 600s
+DoH api.steampowered.com -> 23.200.55.33, 23.200.55.56, 23.200.55.52, 23.200.55.12, 23.200.55.35, 23.200.55.49, 23.200.55.10, 23.200.55.57, 23.200.55.18, 23.200.55.12, 23.200.55.15, 23.200.55.22, 23.200.55.24, 23.200.55.7
+another collector holds .lock_zh_b (pid 12176)
+using 23.200.55.52
+289070 | 2024Q2 | 4,897/4,898 | 35,403/h
+289070 | 2024Q2 | complete 4,897/4,898
+289070 | 2024Q3 | 5,000/6,434 | 168,565/h
+289070 | 2024Q3 | complete 6,434/6,434
+289070 | URLError; rotating
+  23.200.55.52 dropped; cooling 600s
+DoH api.steampowered.com -> 23.200.55.50, 23.200.55.20, 23.200.55.16, 23.200.55.33, 23.200.55.57, 23.200.55.10, 23.200.55.37, 23.200.55.49, 23.200.55.32, 23.200.55.16, 23.200.55.10, 23.200.55.49, 23.200.55.50, 23.200.55.57, 23.200.55.33, 23.200.55.37
+using 23.200.55.20
+another collector holds .lock_zh_b (pid 12176)
+289070 | TimeoutError; rotating
+  23.200.55.20 dropped; cooling 600s
+DoH api.steampowered.com -> 23.200.55.33, 23.200.55.32, 23.200.55.56, 23.200.55.10, 23.200.55.12, 23.200.55.46, 23.200.55.37, 23.200.55.37, 23.200.55.56, 23.200.55.32, 23.200.55.33
+using 23.200.55.33
+289070 | TimeoutError; rotating
+  23.200.55.33 dropped; cooling 600s
+DoH api.steampowered.com -> 23.200.55.15, 23.200.55.37, 23.200.55.56, 23.200.55.12, 23.200.55.32, 23.200.55.33, 23.200.55.46, 23.200.55.15, 23.200.55.37
+using 23.200.55.56
+289070 | 2024Q4 | complete 3,829/3,829
+289070 | 2025Q1 | complete 2,945/2,945
+289070 | URLError; rotating
+  23.200.55.56 dropped; cooling 600s
+another collector holds .lock_zh_b (pid 12176)
+DoH api.steampowered.com -> 23.200.55.16, 23.200.55.22, 23.200.55.37, 23.200.55.15, 23.200.55.35, 23.200.55.56, 23.200.55.57, 23.200.55.9, 23.200.55.37, 23.200.55.16, 23.200.55.32, 23.200.55.56, 23.200.55.12, 23.200.55.46, 23.200.55.47
+using 23.200.55.37
+289070 | TimeoutError; rotating
+  23.200.55.37 dropped; cooling 600s
+DoH api.steampowered.com -> 23.200.55.22, 23.200.55.20, 23.200.55.16, 23.200.55.46, 23.200.55.18, 23.200.55.17, 23.200.55.52, 23.200.55.54, 23.200.55.49, 23.200.55.45, 23.200.55.8, 23.200.55.10, 23.200.55.52, 23.200.55.44, 23.200.55.50, 23.200.55.56
+using 23.200.55.16
+289070 | URLError; rotating
+  23.200.55.16 dropped; cooling 600s
+DoH api.steampowered.com -> 23.200.55.47, 23.200.55.48, 23.200.55.12, 23.200.55.37, 23.200.55.23, 23.200.55.56, 23.200.55.15, 23.200.55.55, 23.200.55.15, 23.200.55.36, 23.200.55.37, 23.200.55.32, 23.200.55.12, 23.200.55.33, 23.200.55.23, 23.200.55.56
+using 23.200.55.47
+289070 | TimeoutError; rotating
+  23.200.55.47 dropped; cooling 600s
+DoH api.steampowered.com -> 23.200.55.57, 23.200.55.55, 23.200.55.15, 23.200.55.47, 23.200.55.37, 23.200.55.56, 23.200.55.28, 23.200.55.32, 23.200.55.33, 23.200.55.36, 23.200.55.47, 23.200.55.56, 23.200.55.15, 23.200.55.32
+another collector holds .lock_zh_b (pid 12176)
+using 23.200.55.28
+289070 | TimeoutError; rotating
+  23.200.55.28 dropped; cooling 600s
+DoH api.steampowered.com -> 23.200.55.36, 23.200.55.15, 23.200.55.36, 23.200.55.15
+using 23.200.55.42
+289070 | TimeoutError; rotating
+  23.200.55.42 dropped; cooling 600s
+DoH api.steampowered.com -> 23.200.55.15, 23.200.55.36, 23.200.55.15, 23.200.55.36
+using 23.200.55.36
+289070 | URLError; rotating
+  23.200.55.36 dropped; cooling 600s
+DoH api.steampowered.com -> 23.200.55.15, 23.200.55.36, 23.200.55.15, 23.200.55.36
+another collector holds .lock_zh_b (pid 12176)
+using 23.200.55.57
+289070 | URLError; rotating
+  23.200.55.57 dropped; cooling 600s
+DoH api.steampowered.com -> 23.200.55.15, 23.200.55.36, 23.200.55.47, 23.200.55.15, 23.200.55.36
+no candidate answered (round 1/4); waiting 45s
+DoH api.steampowered.com -> 23.200.55.36, 23.200.55.47, 23.200.55.15, 23.200.55.47, 23.200.55.15, 23.200.55.36
+using 23.200.55.52
+289070 | URLError; rotating
+  23.200.55.52 dropped; cooling 600s
+another collector holds .lock_zh_b (pid 12176)
+DoH api.steampowered.com -> 23.200.55.47, 23.200.55.36, 23.200.55.15, 23.200.55.56, 23.200.55.15, 23.200.55.36, 23.200.55.47
+using 23.200.55.47
+289070 | 2025Q2 | 4,963/4,964 | 16,698/h
+289070 | 2025Q2 | complete 4,963/4,964
+289070 | 2025Q3 | complete 2,620/2,620
+289070 | TimeoutError; rotating
+  23.200.55.47 dropped; cooling 600s
+DoH api.steampowered.com -> 23.200.55.36, 23.200.55.15, 23.200.55.47, 23.200.55.15
+another collector holds .lock_zh_b (pid 12176)
+using 23.200.55.33
+289070 | TimeoutError; rotating
+  23.200.55.33 dropped; cooling 600s
+DoH api.steampowered.com -> 23.200.55.47, 23.200.55.15, 23.200.55.47, 23.200.55.15
+using 23.200.55.57
+289070 | URLError; rotating
+  23.200.55.57 dropped; cooling 600s
+DoH api.steampowered.com -> 23.200.55.47, 23.200.55.15, 23.200.55.36, 23.200.55.47, 23.200.55.15
+using 23.200.55.20
+289070 | TimeoutError; rotating
+  23.200.55.20 dropped; cooling 600s
+DoH api.steampowered.com -> 23.200.55.15, 23.200.55.47, 23.200.55.36, 23.200.55.36, 23.200.55.15
+using 23.200.55.36
+289070 | 2025Q4 | complete 2,020/2,020
+another collector holds .lock_zh_b (pid 12176)
+289070 | 2026Q1 | complete 1,843/1,843
+289070 | 2026Q2 | complete 1,642/1,642
+289070 | 2026Q3 | complete 1,890/1,890
+289070 | 2026Q4 | complete 1,386/1,386
+1145360 | 2023Q3 | complete 1,177/1,177
+1145360 | 2023Q4 | complete 1,419/1,419
+1145360 | 2024Q1 | complete 1,337/1,337
+1145360 | 2024Q2 | complete 2,965/2,965
+another collector holds .lock_zh_b (pid 12176)
+1145360 | 2024Q3 | complete 1,129/1,129
+1145360 | URLError; rotating
+  23.200.55.36 dropped; cooling 600s
+DoH api.steampowered.com -> 23.200.55.15, 23.200.55.36, 23.200.55.47, 23.200.55.15, 23.200.55.47
+using 23.200.55.33
+1145360 | TimeoutError; rotating
+  23.200.55.33 dropped; cooling 600s
+DoH api.steampowered.com -> 23.200.55.15, 23.200.55.47, 23.200.55.47, 23.200.55.15
+using 23.200.55.52
+1145360 | TimeoutError; rotating
+  23.200.55.52 dropped; cooling 600s
+DoH api.steampowered.com -> 23.200.55.47, 23.200.55.15, 23.200.55.47, 23.200.55.15
+using 23.200.55.20
+1145360 | TimeoutError; rotating
+  23.200.55.20 dropped; cooling 600s
+another collector holds .lock_zh_b (pid 12176)
+DoH api.steampowered.com -> 23.200.55.47, 23.200.55.15, 23.200.55.56, 23.200.55.15, 23.200.55.47
+no candidate answered (round 1/4); waiting 45s
+DoH api.steampowered.com -> 23.200.55.47, 23.200.55.15, 23.200.55.15, 23.200.55.47
+using 23.200.55.15
+1145360 | TimeoutError; rotating
+  23.200.55.15 dropped; cooling 600s
+DoH api.steampowered.com -> 23.200.55.15, 23.200.55.47, 23.200.55.15, 23.200.55.47
+another collector holds .lock_zh_b (pid 12176)
+using 23.200.55.28
+1145360 | URLError; rotating
+  23.200.55.28 dropped; cooling 600s
+DoH api.steampowered.com -> 23.200.55.15, 23.200.55.56, 23.200.55.47, 23.200.55.12, 23.200.55.32, 23.200.55.15, 23.200.55.33, 23.200.55.47
+using 23.200.55.12
+1145360 | TimeoutError; rotating
+  23.200.55.12 dropped; cooling 600s
+DoH api.steampowered.com -> 23.200.55.47, 23.200.55.12, 23.200.55.32, 23.200.55.15, 23.200.55.33, 23.200.55.32, 23.200.55.47, 23.200.55.36, 23.200.55.15, 23.200.55.33
+using 23.200.55.47
+1145360 | TimeoutError; rotating
+  23.200.55.47 dropped; cooling 600s
+DoH api.steampowered.com -> 23.200.55.36, 23.200.55.33, 23.200.55.15, 23.200.55.47, 23.200.55.47, 23.200.55.33, 23.200.55.15, 23.200.55.36
+using 23.200.55.42
+1145360 | TimeoutError; rotating
+  23.200.55.42 dropped; cooling 600s
+another collector holds .lock_zh_b (pid 12176)
+DoH api.steampowered.com -> 23.200.55.56, 23.200.55.15, 23.200.55.47, 23.200.55.36, 23.200.55.47, 23.200.55.56, 23.200.55.36, 23.200.55.15
+using 23.200.55.36
+1145360 | TimeoutError; rotating
+  23.200.55.36 dropped; cooling 600s
+DoH api.steampowered.com -> 23.200.55.47, 23.200.55.15, 23.200.55.33, 23.200.55.47, 23.200.55.56, 23.200.55.15, 23.200.55.36
+using 23.200.55.20
+1145360 | 2024Q4 | complete 1,058/1,058
+1145360 | 2025Q1 | complete 843/843
+1145360 | 2025Q2 | complete 520/520
+1145360 | 2025Q3 | complete 1,198/1,198
+1145360 | 2025Q4 | complete 1,386/1,386
+1145360 | 2026Q1 | complete 834/835
+1145360 | 2026Q2 | complete 844/844
+1145360 | 2026Q3 | complete 830/830
+1145360 | 2026Q4 | complete 791/791
+another collector holds .lock_zh_b (pid 12176)
+255710 | URLError; rotating
+  23.200.55.20 dropped; cooling 600s
+DoH api.steampowered.com -> 23.200.55.36, 23.200.55.15, 23.200.55.15, 23.200.55.36
+using 23.200.55.28
+255710 | URLError; rotating
+  23.200.55.28 dropped; cooling 600s
+DoH api.steampowered.com -> 23.200.55.15, 23.200.55.36, 23.200.55.47, 23.200.55.15, 23.200.55.36
+using 23.200.55.33
+255710 | TimeoutError; rotating
+  23.200.55.33 dropped; cooling 600s
+DoH api.steampowered.com -> 23.200.55.47, 23.200.55.15, 23.200.55.15, 23.200.55.47
+using 23.200.55.57
+255710 | 2023Q3 | complete 1,918/1,918
+255710 | 2023Q4 | complete 1,570/1,570
+another collector holds .lock_zh_b (pid 12176)
+255710 | 2024Q1 | complete 1,203/1,203
+255710 | 2024Q2 | complete 1,338/1,338
+255710 | TimeoutError; rotating
+  23.200.55.57 dropped; cooling 600s
+DoH api.steampowered.com -> 23.200.55.36, 23.200.55.15, 23.200.55.47, 23.200.55.15, 23.200.55.36
+using 23.200.55.42
+255710 | TimeoutError; rotating
+  23.200.55.42 dropped; cooling 600s
+DoH api.steampowered.com -> 23.200.55.33, 23.200.55.15, 23.200.55.36, 23.200.55.32, 23.200.55.47, 23.200.55.47, 23.200.55.36, 23.200.55.15
+using 23.200.55.32
+255710 | URLError; rotating
+  23.200.55.32 dropped; cooling 600s
+another collector holds .lock_zh_b (pid 12176)
+DoH api.steampowered.com -> 23.200.55.15, 23.200.55.47, 23.200.55.36, 23.200.55.47, 23.200.55.15, 23.200.55.36
+using 23.200.55.20
+255710 | URLError; rotating
+  23.200.55.20 dropped; cooling 600s
+DoH api.steampowered.com -> 23.200.55.15, 23.200.55.36, 23.200.55.47, 23.200.55.47, 23.200.55.15, 23.200.55.36
+using 23.200.55.52
+255710 | 2024Q3 | complete 1,299/1,299
+255710 | 2024Q4 | complete 2,623/2,623
+255710 | 2025Q1 | complete 2,359/2,359
+255710 | 2025Q2 | complete 1,284/1,284
+another collector holds .lock_zh_b (pid 12176)
+255710 | 2025Q3 | complete 1,106/1,106
+255710 | TimeoutError; rotating
+  23.200.55.52 dropped; cooling 600s
+DoH api.steampowered.com -> 23.200.55.33, 23.200.55.32, 23.200.55.15, 23.200.55.47, 23.200.55.47, 23.200.55.33, 23.200.55.32, 23.200.55.15
+using 23.200.55.28
+255710 | TimeoutError; rotating
+  23.200.55.28 dropped; cooling 600s
+DoH api.steampowered.com -> 23.200.55.36, 23.200.55.15, 23.200.55.56, 23.200.55.47, 23.200.55.47, 23.200.55.56, 23.200.55.15, 23.200.55.36
+using 23.200.55.33
+255710 | URLError; rotating
+  23.200.55.33 dropped; cooling 600s
+DoH api.steampowered.com -> 23.200.55.23, 23.200.55.15, 23.200.55.55, 23.200.55.36, 23.200.55.46, 23.200.55.47, 23.200.55.37, 23.200.55.28, 23.200.55.32, 23.200.55.36, 23.200.55.47, 23.200.55.15, 23.200.55.56
+using 23.200.55.23
+255710 | TimeoutError; rotating
+  23.200.55.23 dropped; cooling 600s
+another collector holds .lock_zh_b (pid 12176)
+DoH api.steampowered.com -> 23.200.55.15, 23.200.55.36, 23.200.55.47, 23.200.55.36, 23.200.55.47, 23.200.55.15
+using 23.200.55.42
+255710 | 2025Q4 | complete 821/821
+255710 | TimeoutError; rotating
+  23.200.55.42 dropped; cooling 600s
+DoH api.steampowered.com -> 23.200.55.47, 23.200.55.36, 23.200.55.28, 23.200.55.15, 23.200.55.55, 23.200.55.56, 23.200.55.36, 23.200.55.55, 23.200.55.33, 23.200.55.12, 23.200.55.15, 23.200.55.47
+using 23.200.55.36
+255710 | URLError; rotating
+  23.200.55.36 dropped; cooling 600s
+DoH api.steampowered.com -> 23.200.55.9, 23.200.55.37, 23.200.55.20, 23.200.55.19, 23.200.55.35, 23.200.55.32, 23.200.55.57, 23.200.55.10, 23.200.55.24, 23.200.55.37, 23.200.55.10, 23.200.55.45, 23.200.55.43, 23.200.55.19, 23.200.55.20, 23.200.55.52
+using 23.200.55.9
+255710 | 2026Q1 | complete 1,136/1,136
+255710 | 2026Q2 | complete 849/849
+255710 | 2026Q3 | complete 803/803
+255710 | 2026Q4 | complete 543/543
+427520 | 2023Q3 | complete 184/184
+427520 | 2023Q4 | complete 195/195
+427520 | 2024Q1 | complete 192/192
+427520 | 2024Q2 | complete 155/155
+427520 | 2024Q3 | complete 170/170
+427520 | 2024Q4 | complete 632/632
+427520 | 2025Q1 | complete 207/207
+another collector holds .lock_zh_b (pid 12176)
+427520 | TimeoutError; rotating
+  23.200.55.9 dropped; cooling 600s
+DoH api.steampowered.com -> 23.200.55.37, 23.200.55.40, 23.200.55.32, 23.200.55.35, 23.200.55.43, 23.200.55.19, 23.200.55.22, 23.200.55.16, 23.200.55.37, 23.200.55.10, 23.200.55.15, 23.200.55.48, 23.200.55.47, 23.200.55.23, 23.200.55.56, 23.200.55.28
+using 23.200.55.32
+427520 | URLError; rotating
+  23.200.55.32 dropped; cooling 600s
+DoH api.steampowered.com -> 23.200.55.16, 23.200.55.20, 23.200.55.7, 23.200.55.15, 23.200.55.10, 23.200.55.24, 23.200.55.18, 23.200.55.8, 23.200.55.19, 23.200.55.17, 23.200.55.26, 23.200.55.21, 23.200.55.34, 23.200.55.29, 23.200.55.18, 23.200.55.27
+using 23.200.55.20
+427520 | 2025Q2 | complete 173/173
+427520 | TimeoutError; rotating
+  23.200.55.20 dropped; cooling 600s
+DoH api.steampowered.com -> 23.200.55.36, 23.200.55.23, 23.200.55.14, 23.200.55.12, 23.200.55.32, 23.200.55.19, 23.200.55.15, 23.200.55.37, 23.200.55.37, 23.200.55.23, 23.200.55.32, 23.200.55.57, 23.200.55.6, 23.200.55.45, 23.200.55.46, 23.200.55.39
+using 23.200.55.15
+427520 | TimeoutError; rotating
+  23.200.55.15 dropped; cooling 600s
+another collector holds .lock_zh_b (pid 12176)
+DoH api.steampowered.com -> 23.200.55.30, 23.200.55.32, 23.200.55.23, 23.200.55.22, 23.200.55.27, 23.200.55.29, 23.200.55.20, 23.200.55.25, 23.200.55.25, 23.200.55.26, 23.200.55.28, 23.200.55.29, 23.200.55.30, 23.200.55.32, 23.200.55.20, 23.200.55.22
+using 23.200.55.27
+427520 | URLError; rotating
+  23.200.55.27 dropped; cooling 600s
+DoH api.steampowered.com -> 23.200.55.45, 23.200.55.35, 23.200.55.56, 23.200.55.52, 23.200.55.16, 23.200.55.57, 23.200.55.10, 23.200.55.32, 23.200.55.20, 23.200.55.28, 23.200.55.40, 23.200.55.42, 23.200.55.22, 23.200.55.49, 23.200.55.32, 23.200.55.26
+using 23.200.55.45
+427520 | 2025Q3 | complete 152/152
+427520 | 2025Q4 | complete 189/189
+427520 | 2026Q1 | complete 187/187
+427520 | 2026Q2 | complete 229/229
+427520 | 2026Q3 | complete 222/222
+427520 | 2026Q4 | complete 133/133
+108600 | 2023Q3 | complete 1,278/1,278
+108600 | 2023Q4 | complete 1,306/1,306
+108600 | 2024Q1 | complete 1,255/1,255
+108600 | 2024Q2 | complete 1,003/1,003
+108600 | 2024Q3 | complete 1,030/1,030
+108600 | 2024Q4 | complete 1,182/1,183
+another collector holds .lock_zh_b (pid 12176)
+108600 | 2025Q1 | complete 1,208/1,208
+108600 | 2025Q2 | complete 882/882
+108600 | 2025Q3 | complete 804/804
+108600 | 2025Q4 | complete 1,208/1,209
+108600 | 2026Q1 | complete 905/906
+108600 | 2026Q2 | complete 945/945
+108600 | TimeoutError; rotating
+  23.200.55.45 dropped; cooling 600s
+DoH api.steampowered.com -> 23.219.170.50, 23.219.170.59, 23.219.170.59, 23.219.170.50
+using 23.219.170.59
+108600 | URLError; rotating
+  23.219.170.59 dropped; cooling 600s
+another collector holds .lock_zh_b (pid 12176)
+DoH api.steampowered.com -> 23.219.170.50, 23.219.170.59, 23.219.170.50, 23.219.170.59
+using 23.200.55.20
+108600 | TimeoutError; rotating
+  23.200.55.20 dropped; cooling 600s
+DoH api.steampowered.com -> 23.219.170.50, 23.219.170.59, 23.219.170.50, 23.219.170.59
+using 23.219.170.50
+108600 | 2026Q3 | complete 2,053/2,053
+108600 | URLError; rotating
+  23.219.170.50 dropped; cooling 600s
+DoH api.steampowered.com -> 23.219.170.59, 23.219.170.50, 23.219.170.50, 23.219.170.59
+using 23.200.55.27
+108600 | 2026Q4 | complete 1,927/1,929
+294100 | 2023Q3 | complete 710/710
+294100 | 2023Q4 | complete 763/763
+294100 | 2024Q1 | complete 713/714
+294100 | 2024Q2 | complete 912/912
+another collector holds .lock_zh_b (pid 12176)
+294100 | 2024Q3 | complete 785/785
+294100 | 2024Q4 | complete 1,063/1,064
+294100 | 2025Q1 | complete 1,026/1,026
+294100 | 2025Q2 | complete 1,008/1,008
+294100 | 2025Q3 | complete 1,211/1,211
+294100 | 2025Q4 | complete 1,275/1,276
+294100 | 2026Q1 | complete 974/974
+294100 | 2026Q2 | complete 917/917
+294100 | 2026Q3 | complete 969/969
+294100 | 2026Q4 | complete 1,195/1,195
+stream zh_b finished

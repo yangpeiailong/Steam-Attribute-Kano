@@ -1,0 +1,20 @@
+{
+  "all": {
+    "rows": 100000,
+    "weight_sum": 99999.99999999996,
+    "weighted_recommend_rate": 0.9213233326001733,
+    "unweighted_recommend_rate": 0.91798
+  },
+  "english": {
+    "rows": 50000,
+    "weight_sum": 49999.99999999999,
+    "weighted_recommend_rate": 0.924310576900166,
+    "unweighted_recommend_rate": 0.92812
+  },
+  "schinese": {
+    "rows": 50000,
+    "weight_sum": 49999.999999999985,
+    "weighted_recommend_rate": 0.915827540477232,
+    "unweighted_recommend_rate": 0.90784
+  }
+}

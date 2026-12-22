@@ -1,0 +1,8 @@
+{
+  "model": "deepseek-flash",
+  "sample_rows": 100000,
+  "cached": 100000,
+  "exported": 100000,
+  "missing": 0,
+  "prompt_chars": 4105
+}

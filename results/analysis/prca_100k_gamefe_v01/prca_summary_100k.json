@@ -1,0 +1,29 @@
+{
+  "all": {
+    "rows": 100000,
+    "features": 84,
+    "recommend_rate": 0.91798,
+    "dropped_thin_dummies": {
+      "A10:NEU": 16,
+      "A13:POS": 15,
+      "A13:NEU": 13,
+      "A14:NEU": 12
+    },
+    "typology": {
+      "A01": "must_be",
+      "A02": "attractive",
+      "A03": "attractive",
+      "A04": "attractive",
+      "A05": "performance",
+      "A06": "must_be",
+      "A07": "attractive",
+      "A08": "performance",
+      "A09": "performance",
+      "A10": "performance",
+      "A11": "must_be",
+      "A12": "must_be",
+      "A13": "insufficient_support",
+      "A14": "must_be"
+    }
+  }
+}
