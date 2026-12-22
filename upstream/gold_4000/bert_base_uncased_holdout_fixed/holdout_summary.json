@@ -1,0 +1,22 @@
+{
+  "checkpoint_epoch": 19,
+  "model_type": "bert",
+  "threshold": 0.5,
+  "holdout_rows": 790,
+  "holdout_micro": {
+    "precision": 0.5695006747638327,
+    "recall": 0.6279761904761905,
+    "f1": 0.5973106864826611
+  },
+  "holdout_macro_all_42_labels": {
+    "precision": 0.38919108083145393,
+    "recall": 0.3661897510252019,
+    "f1": 0.3622345834446047
+  },
+  "holdout_macro_labels_with_positives": {
+    "precision": 0.43015856302423855,
+    "recall": 0.40473604060680207,
+    "f1": 0.4003645395966684
+  },
+  "holdout_exact_match": 0.6392405063291139
+}

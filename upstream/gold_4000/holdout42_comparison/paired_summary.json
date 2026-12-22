@@ -1,0 +1,26 @@
+{
+  "gold_n": 790,
+  "valid_predictions": {
+    "BERT": 790,
+    "DeepSeek": 790
+  },
+  "matched_n": {
+    "all": 790,
+    "recommended": 591,
+    "not_recommended": 199
+  },
+  "models": {
+    "BERT": {
+      "micro_f1": 0.5973106864826611,
+      "macro_f1_labels_with_gold_positives": 0.40036453959666835,
+      "labels_with_gold_positives": 38,
+      "macro_abs_prevalence_bias_pp": 0.5515370705244124
+    },
+    "DeepSeek": {
+      "micro_f1": 0.7533568904593639,
+      "macro_f1_labels_with_gold_positives": 0.5581375040407999,
+      "labels_with_gold_positives": 38,
+      "macro_abs_prevalence_bias_pp": 0.4309825195901146
+    }
+  }
+}

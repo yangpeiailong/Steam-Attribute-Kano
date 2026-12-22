@@ -1,0 +1,24 @@
+{
+  "training_rows": 2907,
+  "holdout_rows": 790,
+  "development_unclear_excluded": 15,
+  "holdout_unclear_excluded": 10,
+  "development_exact_text_overlaps_excluded": 278,
+  "holdout_labels_with_observed_positives": 38,
+  "holdout_micro": {
+    "precision": 0.4026639344262295,
+    "recall": 0.5848214285714286,
+    "f1": 0.47694174757281554
+  },
+  "holdout_macro_all_42_labels": {
+    "precision": 0.2852304091581588,
+    "recall": 0.34979565975043003,
+    "f1": 0.2843342310715406
+  },
+  "holdout_macro_labels_with_positives": {
+    "precision": 0.3152546627537544,
+    "recall": 0.3866162555136332,
+    "f1": 0.3142641501317028
+  },
+  "holdout_exact_match": 0.5354430379746835
+}

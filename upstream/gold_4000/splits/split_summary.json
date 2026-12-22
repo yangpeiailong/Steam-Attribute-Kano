@@ -1,0 +1,10 @@
+{
+  "development": {
+    "rows": 3200,
+    "unclear": 15
+  },
+  "holdout": {
+    "rows": 800,
+    "unclear": 10
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "checkpoint_epoch": 6,
+  "threshold": 0.5,
+  "holdout_rows": 790,
+  "holdout_micro": {
+    "precision": 0.37708830548926014,
+    "recall": 0.47023809523809523,
+    "f1": 0.4185430463576159
+  },
+  "holdout_macro_all_42_labels": {
+    "precision": 0.1757953778400714,
+    "recall": 0.2220477895730943,
+    "f1": 0.18637351730982168
+  },
+  "holdout_macro_labels_with_positives": {
+    "precision": 0.19430015445481577,
+    "recall": 0.24542124110710417,
+    "f1": 0.20599178228980292
+  },
+  "holdout_exact_match": 0.5658227848101266
+}

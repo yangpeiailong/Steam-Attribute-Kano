@@ -1,0 +1,19 @@
+{
+  "unique": 4000,
+  "double_coded": 1200,
+  "single_coded": 2800,
+  "disagreements": 313,
+  "unclear_for_review": 33,
+  "adjudication_count": 335,
+  "duplicate_label_entries": [],
+  "exact_set": {
+    "label": "EXACT_SET",
+    "n": 1200,
+    "agreement": 0.7391666666666666,
+    "alpha": 0.6532430120953739,
+    "both_positive": "",
+    "one_positive": "",
+    "positive_agreement": ""
+  },
+  "binary_label_comparable_pairs": 1183
+}

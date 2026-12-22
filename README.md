@@ -67,7 +67,7 @@ same for the interaction model, resampling games as whole blocks.
 | Annotated sample | 100,000 reviews, 50,000 English and 50,000 Chinese, in 275 game-quarter cells across 21 games | `data/labels_100k_v01/` |
 | Labels | 14 attributes × 3 polarities = 42 columns per review | `data/labels_100k_v01/review_labels_42.csv` |
 | Human–machine agreement | Cohen's κ 0.709 (English), 0.726 (Chinese); mean human–human κ 0.851 | `results/analysis/label_validate_v01/` |
-| Labeller choice | micro-F1 0.753 for the prompted LLM on the 790-review holdout, against 0.597 for BERT | `results/analysis/labels_100k_v01/` |
+| Labeller choice | micro-F1 0.753 for the prompted LLM on the 790-review holdout, against 0.597 for BERT; the family benchmark is in the companion study, `upstream/gold_4000/` | `upstream/gold_4000/holdout42_comparison/` |
 | Failure effect (unweighted, pooled) | `mb_fail` −2.294, 95% interval [−2.646, −1.759] | `results/analysis/noncomp_100k_v01/` |
 | Asymmetry | interaction with praise 0.231 [−0.13, 0.59]; with criticism 1.357 [1.17, 1.49] | same |
 | Marginal effect of a failure | −14.84 percentage points pooled; −4.03 English, −26.48 Chinese | `results/analysis/ame_100k_v01/` |
@@ -83,6 +83,13 @@ results/
   analysis/                   one directory per estimation run
   logs/                       collection and inference logs
 upstream/
+  gold_4000/                  the annotation experiment and labeller benchmark behind Section 4.4
+    splits/                   development and holdout review ids
+    pre_adjudication/         agreement before adjudication
+    tfidf_baseline_v01/       TF-IDF + logistic regression summaries and per-label metrics
+    bert_base_uncased_holdout_fixed/  BERT-base frozen checkpoint results
+    deberta_v01/, deberta_holdout_v02_fixed/  DeBERTa-v3 first and retrained runs
+    holdout42_comparison/     paired BERT vs prompted-LLM comparison on the same 790 reviews
   steam1_taxonomy/            the contextual topic model that produced the attributes
     scripts/                  prepare_topic_dataset.py, run_bertopic.py, map_topics.py
     frozen_outputs/           topic_info_v3.csv, topic_mapping_v3.csv, bertopic_topics_v3.csv, topic_representative_docs_v3.csv
